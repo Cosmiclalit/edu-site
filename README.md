@@ -18,6 +18,10 @@ An interactive Chemistry learning portal for students of **Class 9, Class 10, Cl
 - `backend/` — Node.js + Express REST API (`server.js`), curriculum dataset (`data/curriculum.json`), and chapter PDFs (`notes/`).
 - `frontend/` — React.js + Vite application (`src/`).
 
+## Live Deployment
+- **Frontend (Vercel):** https://edu-site-kappa-navy.vercel.app
+- **Backend API (Render):** https://edu-site-i4ed.onrender.com
+
 ## Prerequisites
 - **Node.js (v18+)** and **npm** (if not yet installed on macOS, download the macOS installer from [nodejs.org](https://nodejs.org/) or install via Homebrew: `brew install node`).
 

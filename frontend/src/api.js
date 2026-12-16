@@ -1,6 +1,10 @@
 import fallbackData from "./data/curriculumFallback.json";
 
-const API_ORIGIN = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
+const DEFAULT_PROD_API = "https://edu-site-i4ed.onrender.com";
+const API_ORIGIN = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? DEFAULT_PROD_API : "")
+).replace(/\/+$/, "");
 const API_BASE = `${API_ORIGIN}/api`;
 
 /**

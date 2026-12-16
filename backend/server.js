@@ -9,6 +9,8 @@ const __dirname = path.dirname(__filename);
 
 const app = express();
 const PORT = process.env.PORT || 5001;
+const FRONTEND_URL =
+  process.env.FRONTEND_URL || "https://edu-site-kappa-navy.vercel.app";
 const DATA_PATH = path.join(__dirname, "data", "curriculum.json");
 const NOTES_DIR = path.join(__dirname, "notes");
 const FRONTEND_DIST = path.join(__dirname, "..", "frontend", "dist");
@@ -186,6 +188,19 @@ if (fs.existsSync(FRONTEND_DIST)) {
   app.use(express.static(FRONTEND_DIST));
   app.get("*", (_req, res) => {
     res.sendFile(path.join(FRONTEND_DIST, "index.html"));
+  });
+} else {
+  app.get("/", (_req, res) => {
+    res.json({
+      status: "ok",
+      service: "Chemistry by Nand Kishore Shivhare API",
+      frontend: FRONTEND_URL,
+      endpoints: {
+        health: "/api/health",
+        classes: "/api/classes",
+        chapters: "/api/classes/10/chapters",
+      },
+    });
   });
 }
 
