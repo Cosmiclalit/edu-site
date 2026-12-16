@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2956 >>
+stream
+0.05 0.14 0.24 rg 40 735 532 70 re f
+0.13 0.83 0.93 rg 40 735 532 4 re f
+BT /F2 16 Tf 1 1 1 rg 56 778 Td (CHEMISTRY BY NAND KISHORE SHIVHARE) Tj ET
+BT /F1 11 Tf 0.65 0.90 0.96 rg 56 755 Td (Class 12  |  Chapter 6: Haloalkanes and Haloarenes  \(Organic Chemistry\)) Tj ET
+0.06 0.45 0.56 rg 40 686 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 690 Td (1. Chapter Overview) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 46 674 Td (Compare SN1 vs. SN2 nucleophilic substitution mechanisms, optical activity &) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 46 660 Td (chirality, elimination \(Zaitsev rule\), Wurtz-Fittig, and haloarene resonance.) Tj ET
+0.06 0.45 0.56 rg 40 624 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 628 Td (2. Key Topics Covered) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 612 Td (1. Preparation: Darzens, Finkelstein & Swarts reactions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 598 Td (2. SN1 \(racemisation, 3 deg >2 deg >1 deg \) vs SN2 \(inversion, 1 deg >2 deg >3 deg) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 584 Td (\)) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 570 Td (3. Optical isomerism, chiral carbon & enantiomers) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 556 Td (4. Haloarenes: low reactivity & electrophilic substitution) Tj ET
+0.06 0.45 0.56 rg 40 520 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 524 Td (3. Important Formulas, Laws & Reactions) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 50 508 Td (* SN2 reactivity: CH3X > 1 deg > 2 deg > 3 deg \(Walden inversion\)) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 50 494 Td (* SN1 reactivity: 3 deg > 2 deg > 1 deg > CH3X \(Carbocation intermediate\)) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 50 480 Td (* Finkelstein: R-X + NaI -acetone-> R-I + NaX) Tj ET
+0.06 0.45 0.56 rg 40 444 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 448 Td (4. Self-Check Practice Questions) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 432 Td (Q1. Which alkyl halide undergoes SN2 reaction fastest?) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 418 Td (\(A\) \(CH3\)3C-Br \(B\) \(CH3\)2CH-Br \(C\) CH3CH2-Br \(D\) CH3-Br) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 402 Td (Q2. Swarts reaction is used to prepare:) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 388 Td (\(A\) Alkyl iodides \(B\) Alkyl fluorides \(C\) Aryl chlorides \(D\) Grignard reagents) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 372 Td (Q3. Chlorobenzene is less reactive towards nucleophilic substitution than) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 358 Td (chloroethane mainly due to:) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 344 Td (\(A\) Inductive effect only \(B\) Partial double bond character of C-Cl bond by) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 330 Td (resonance \(C\) Higher molecular mass \(D\) Hydrogen bonding) Tj ET
+BT /F2 9.5 Tf 0.06 0.45 0.36 rg 46 308 Td (Answer Key ->  Q1: D   |   Q2: B   |   Q3: B) Tj ET
+0.85 0.88 0.92 rg 40 44 532 0.8 re f
+BT /F1 8.5 Tf 0.38 0.44 0.52 rg 42 30 Td (Prepared for Class 12 Students  |  Chemistry by Nand Kishore Shivhare) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3404
+%%EOF

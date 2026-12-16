@@ -1,0 +1,1445 @@
+{
+  "classes": [
+    {
+      "id": "9",
+      "name": "Class 9",
+      "roman": "IX",
+      "atomicNumber": "09",
+      "elementSymbol": "F",
+      "elementName": "Foundation",
+      "tagline": "Matter, Atoms & Molecular Basics",
+      "description": "Build rock-solid fundamentals in physical states of matter, mixtures, laws of chemical combination, and atomic structure.",
+      "accent": "#0284c7"
+    },
+    {
+      "id": "10",
+      "name": "Class 10",
+      "roman": "X",
+      "atomicNumber": "10",
+      "elementSymbol": "Ne",
+      "elementName": "Board Prep",
+      "tagline": "Reactions, Acids, Metals & Carbon",
+      "description": "Master balanced chemical equations, pH scale, reactivity series, metallurgy, and the versatile bonding of carbon compounds.",
+      "accent": "#0f766e"
+    },
+    {
+      "id": "11",
+      "name": "Class 11",
+      "roman": "XI",
+      "atomicNumber": "11",
+      "elementSymbol": "Na",
+      "elementName": "Core",
+      "tagline": "Quantum Atom, Thermodynamics & Hydrocarbons",
+      "description": "Transition to senior-secondary chemistry with mole concept, orbitals, VSEPR bonding, enthalpy, equilibrium, and GOC.",
+      "accent": "#4338ca"
+    },
+    {
+      "id": "12",
+      "name": "Class 12",
+      "roman": "XII",
+      "atomicNumber": "12",
+      "elementSymbol": "Mg",
+      "elementName": "Mastery",
+      "tagline": "Solutions, Electrochemistry & Organic Synthesis",
+      "description": "Ace Board & competitive exams with colligative properties, Nernst equation, kinetics, coordination chemistry, and organic mechanisms.",
+      "accent": "#b45309"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c9-ch1",
+      "classId": "9",
+      "chapterNumber": 1,
+      "title": "Matter in Our Surroundings",
+      "branch": "Physical",
+      "summary": "Explore the particulate nature of matter, states of matter (solid, liquid, gas), interconversion by temperature and pressure, and latent heat.",
+      "topics": [
+        "Characteristics of particles of matter",
+        "States of matter & intermolecular forces",
+        "Sublimation, latent heat & evaporation",
+        "Kelvin-Celsius temperature conversion"
+      ],
+      "formulas": [
+        "T(K) = t(°C) + 273.15",
+        "Latent heat of fusion of ice ≈ 3.34 × 10^5 J/kg",
+        "Rate of evaporation ∝ Surface Area × Temperature × Wind Speed"
+      ],
+      "video": {
+        "title": "Matter in Our Surroundings — Complete Lecture",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Matter+in+Our+Surroundings+Nand+Kishore+Shivhare",
+        "duration": "38 mins"
+      },
+      "notes": {
+        "title": "Class 9 Ch 1 — Matter in Our Surroundings Notes",
+        "pdfFile": "class-9-ch1-matter-in-our-surroundings.pdf",
+        "pdfUrl": "/api/notes/class-9-ch1-matter-in-our-surroundings.pdf",
+        "pages": 4
+      },
+      "quiz": [
+        {
+          "question": "Which process converts a solid directly into gas without passing through the liquid state?",
+          "options": ["Condensation", "Sublimation", "Vaporisation", "Fusion"],
+          "correctIndex": 1,
+          "explanation": "Sublimation is the direct transition from solid to gas (e.g., camphor, naphthalene, dry ice)."
+        },
+        {
+          "question": "Convert 25°C to the Kelvin scale:",
+          "options": ["248 K", "273 K", "298 K", "310 K"],
+          "correctIndex": 2,
+          "explanation": "T(K) = 25 + 273 = 298 K."
+        },
+        {
+          "question": "Why does evaporation cause cooling?",
+          "options": [
+            "Particles release heat to air",
+            "Particles absorb latent heat from the surroundings",
+            "Atmospheric pressure increases",
+            "Density of liquid increases"
+          ],
+          "correctIndex": 1,
+          "explanation": "High-energy surface molecules absorb energy from the surroundings to overcome intermolecular forces."
+        }
+      ]
+    },
+    {
+      "id": "c9-ch2",
+      "classId": "9",
+      "chapterNumber": 2,
+      "title": "Is Matter Around Us Pure?",
+      "branch": "General",
+      "summary": "Distinguish pure substances (elements and compounds) from mixtures, solutions, suspensions, colloids, and physical vs. chemical changes.",
+      "topics": [
+        "Pure substances vs. homogeneous & heterogeneous mixtures",
+        "True solutions, colloids & Tyndall effect",
+        "Concentration of a solution (mass/mass %, mass/volume %)",
+        "Physical and chemical changes"
+      ],
+      "formulas": [
+        "Mass % = (Mass of solute / Mass of solution) × 100",
+        "Mass by volume % = (Mass of solute / Volume of solution) × 100",
+        "Solution = Solute + Solvent"
+      ],
+      "video": {
+        "title": "Is Matter Around Us Pure? — Full Concept Video",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Is+Matter+Around+Us+Pure",
+        "duration": "42 mins"
+      },
+      "notes": {
+        "title": "Class 9 Ch 2 — Is Matter Around Us Pure? Notes",
+        "pdfFile": "class-9-ch2-is-matter-around-us-pure.pdf",
+        "pdfUrl": "/api/notes/class-9-ch2-is-matter-around-us-pure.pdf",
+        "pages": 4
+      },
+      "quiz": [
+        {
+          "question": "Which phenomenon is shown by colloids when a beam of light passes through them?",
+          "options": ["Brownian motion", "Tyndall effect", "Electrolysis", "Sublimation"],
+          "correctIndex": 1,
+          "explanation": "Colloidal particles are large enough to scatter a beam of visible light, known as the Tyndall effect."
+        },
+        {
+          "question": "A solution contains 40 g of common salt in 320 g of water. What is its concentration (mass %)?",
+          "options": ["11.1%", "12.5%", "8.0%", "14.2%"],
+          "correctIndex": 0,
+          "explanation": "Total mass of solution = 40 + 320 = 360 g. Mass % = (40 / 360) × 100 = 11.1%."
+        },
+        {
+          "question": "Which of the following is a pure compound?",
+          "options": ["Air", "Milk", "Distilled water", "Brass"],
+          "correctIndex": 2,
+          "explanation": "Distilled water (H2O) has fixed composition by mass, whereas air, milk, and brass are mixtures."
+        }
+      ]
+    },
+    {
+      "id": "c9-ch3",
+      "classId": "9",
+      "chapterNumber": 3,
+      "title": "Atoms and Molecules",
+      "branch": "Physical",
+      "summary": "Understand laws of chemical combination, Dalton's atomic theory, chemical formulae using valency, atomic & molecular masses, and the mole concept.",
+      "topics": [
+        "Laws of conservation of mass & constant proportions",
+        "Dalton's atomic theory & IUPAC symbols",
+        "Writing chemical formulae using criss-cross valency",
+        "Molecular mass & formula unit mass"
+      ],
+      "formulas": [
+        "1 u = 1/12th mass of one Carbon-12 atom",
+        "Avogadro Constant (N_A) = 6.022 × 10^23 mol^-1",
+        "Moles (n) = Given mass (m) / Molar mass (M)"
+      ],
+      "video": {
+        "title": "Atoms and Molecules — Valency & Formulae",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Atoms+and+Molecules",
+        "duration": "46 mins"
+      },
+      "notes": {
+        "title": "Class 9 Ch 3 — Atoms and Molecules Notes",
+        "pdfFile": "class-9-ch3-atoms-and-molecules.pdf",
+        "pdfUrl": "/api/notes/class-9-ch3-atoms-and-molecules.pdf",
+        "pages": 5
+      },
+      "quiz": [
+        {
+          "question": "What is the chemical formula of Aluminium Sulphate?",
+          "options": ["AlSO4", "Al2SO4", "Al2(SO4)3", "Al3(SO4)2"],
+          "correctIndex": 2,
+          "explanation": "Al has valency +3 and SO4^2- has valency -2. Criss-crossing gives Al2(SO4)3."
+        },
+        {
+          "question": "In water (H2O), the ratio of mass of Hydrogen to Oxygen is always:",
+          "options": ["2:1", "1:8", "1:16", "1:2"],
+          "correctIndex": 1,
+          "explanation": "Mass of H2 : O = 2 : 16 = 1 : 8 (Law of Constant Proportions)."
+        },
+        {
+          "question": "What is the molecular mass of HNO3 (H=1, N=14, O=16)?",
+          "options": ["47 u", "52 u", "63 u", "70 u"],
+          "correctIndex": 2,
+          "explanation": "1 + 14 + (3 × 16) = 63 u."
+        }
+      ]
+    },
+    {
+      "id": "c9-ch4",
+      "classId": "9",
+      "chapterNumber": 4,
+      "title": "Structure of the Atom",
+      "branch": "Inorganic",
+      "summary": "Discover electrons, protons, and neutrons, Thomson, Rutherford, and Bohr models, electronic configuration, valency, isotopes, and isobars.",
+      "topics": [
+        "Subatomic particles (e-, p+, n0)",
+        "Thomson, Rutherford & Bohr atomic models",
+        "Bohr-Bury distribution of electrons in shells (2n^2)",
+        "Valency, atomic number, mass number, isotopes & isobars"
+      ],
+      "formulas": [
+        "Max electrons in shell n = 2n^2 (K=2, L=8, M=18, N=32)",
+        "Mass Number (A) = Protons (Z) + Neutrons (N)",
+        "Isotopes: same Z, different A | Isobars: same A, different Z"
+      ],
+      "video": {
+        "title": "Structure of the Atom — Bohr Model & Isotopes",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Structure+of+the+Atom",
+        "duration": "44 mins"
+      },
+      "notes": {
+        "title": "Class 9 Ch 4 — Structure of the Atom Notes",
+        "pdfFile": "class-9-ch4-structure-of-the-atom.pdf",
+        "pdfUrl": "/api/notes/class-9-ch4-structure-of-the-atom.pdf",
+        "pages": 5
+      },
+      "quiz": [
+        {
+          "question": "Who discovered the neutron in 1932?",
+          "options": ["J.J. Thomson", "E. Rutherford", "James Chadwick", "Niels Bohr"],
+          "correctIndex": 2,
+          "explanation": "James Chadwick discovered the electrically neutral particle called the neutron."
+        },
+        {
+          "question": "What is the electronic configuration of Chlorine (Z = 17)?",
+          "options": ["2, 8, 7", "2, 7, 8", "2, 8, 8", "2, 6, 9"],
+          "correctIndex": 0,
+          "explanation": "K shell holds 2, L shell holds 8, and remaining 7 electrons go into M shell: 2, 8, 7."
+        },
+        {
+          "question": "Which pair represents isobars?",
+          "options": ["1H1 and 1H2", "6C12 and 6C14", "18Ar40 and 20Ca40", "17Cl35 and 17Cl37"],
+          "correctIndex": 2,
+          "explanation": "Argon-40 and Calcium-40 have different atomic numbers (18, 20) but the same mass number (40)."
+        }
+      ]
+    },
+    {
+      "id": "c10-ch1",
+      "classId": "10",
+      "chapterNumber": 1,
+      "title": "Chemical Reactions and Equations",
+      "branch": "Physical",
+      "summary": "Learn to write and balance chemical equations and classify combination, decomposition, displacement, double displacement, and redox reactions.",
+      "topics": [
+        "Balancing chemical equations (Law of Conservation of Mass)",
+        "Types of reactions: Combination, Decomposition, Displacement",
+        "Oxidation and Reduction (Redox) reactions",
+        "Corrosion and Rancidity in everyday life"
+      ],
+      "formulas": [
+        "2Mg(s) + O2(g) → 2MgO(s)",
+        "CaCO3(s) —Δ→ CaO(s) + CO2(g)",
+        "CuO + H2 —Δ→ Cu + H2O (Redox)"
+      ],
+      "video": {
+        "title": "Chemical Reactions & Equations — Balancing Made Easy",
+        "youtubeUrl": "https://youtu.be/PntaYzeiPs4?feature=shared",
+        "duration": "48 mins"
+      },
+      "notes": {
+        "title": "Class 10 Ch 1 — Chemical Reactions & Equations Notes",
+        "pdfFile": "class-10-ch1-chemical-reactions-and-equations.pdf",
+        "pdfUrl": "/api/notes/class-10-ch1-chemical-reactions-and-equations.pdf",
+        "pages": 5
+      },
+      "quiz": [
+        {
+          "question": "In the reaction ZnO + C → Zn + CO, which substance is oxidised?",
+          "options": ["ZnO", "C", "Zn", "None"],
+          "correctIndex": 1,
+          "explanation": "Carbon (C) gains oxygen to become CO, so Carbon is oxidised while ZnO is reduced."
+        },
+        {
+          "question": "Why are chips packets flushed with Nitrogen gas?",
+          "options": [
+            "To increase weight",
+            "To prevent rancidity (oxidation of fats/oils)",
+            "To make chips sweet",
+            "To absorb moisture"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nitrogen is inert and prevents atmospheric oxygen from oxidising oils in food (rancidity)."
+        },
+        {
+          "question": "Reaction between BaCl2 and Na2SO4 forming white precipitate BaSO4 is an example of:",
+          "options": [
+            "Combination reaction",
+            "Thermal decomposition",
+            "Double displacement / Precipitation",
+            "Photolytic decomposition"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ions exchange between BaCl2 and Na2SO4 to form insoluble BaSO4 precipitate."
+        }
+      ]
+    },
+    {
+      "id": "c10-ch2",
+      "classId": "10",
+      "chapterNumber": 2,
+      "title": "Acids, Bases and Salts",
+      "branch": "Inorganic",
+      "summary": "Understand indicators, chemical reactions of acids and bases, pH scale in daily life, and preparation & uses of important industrial salts.",
+      "topics": [
+        "Acid-base indicators (Litmus, Phenolphthalein, Methyl Orange)",
+        "Reactions with metals, carbonates, and neutralisation",
+        "pH scale (0 to 14) & importance in digestion, soil, tooth decay",
+        "Bleaching powder, Baking soda, Washing soda & Plaster of Paris"
+      ],
+      "formulas": [
+        "pH = -log10[H3O+] (pH < 7 acidic, pH = 7 neutral, pH > 7 basic)",
+        "Bleaching Powder: Ca(OH)2 + Cl2 → CaOCl2 + H2O",
+        "Plaster of Paris: CaSO4·2H2O —373K→ CaSO4·½H2O + 1½H2O"
+      ],
+      "video": {
+        "title": "Acids, Bases and Salts — pH & Important Salts",
+        "youtubeUrl": "https://youtu.be/Sge1Zkb9xac?feature=shared",
+        "duration": "52 mins"
+      },
+      "notes": {
+        "title": "Class 10 Ch 2 — Acids, Bases and Salts Notes",
+        "pdfFile": "class-10-ch2-acids-bases-and-salts.pdf",
+        "pdfUrl": "/api/notes/class-10-ch2-acids-bases-and-salts.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "What is the chemical formula of Plaster of Paris?",
+          "options": ["CaSO4·2H2O", "CaSO4·½H2O", "CaOCl2", "Na2CO3·10H2O"],
+          "correctIndex": 1,
+          "explanation": "Plaster of Paris is calcium sulphate hemihydrate: CaSO4·½H2O."
+        },
+        {
+          "question": "Tooth decay starts when the pH of the mouth falls below:",
+          "options": ["7.0", "6.5", "5.5", "8.2"],
+          "correctIndex": 2,
+          "explanation": "Bacteria produce acids that lower mouth pH below 5.5, corroding calcium hydroxyapatite enamel."
+        },
+        {
+          "question": "Which gas is evolved when Dilute HCl reacts with Zinc granules?",
+          "options": ["Oxygen", "Chlorine", "Hydrogen", "Carbon dioxide"],
+          "correctIndex": 2,
+          "explanation": "Zn + 2HCl → ZnCl2 + H2↑ (burns with a pop sound)."
+        }
+      ]
+    },
+    {
+      "id": "c10-ch3",
+      "classId": "10",
+      "chapterNumber": 3,
+      "title": "Metals and Non-metals",
+      "branch": "Inorganic",
+      "summary": "Study physical & chemical properties of metals/non-metals, reactivity series, ionic bonding, metallurgy (extraction of metals), and corrosion prevention.",
+      "topics": [
+        "Amphoteric oxides & reactivity series",
+        "Formation & properties of ionic compounds",
+        "Roasting, calcination, thermite reaction & electrolytic refining",
+        "Galvanisation, alloying & prevention of corrosion"
+      ],
+      "formulas": [
+        "Al2O3 + 2NaOH → 2NaAlO2 + H2O (Amphoteric oxide)",
+        "Thermite: Fe2O3(s) + 2Al(s) → 2Fe(l) + Al2O3(s) + Heat",
+        "Roasting (sulphide ores) vs Calcination (carbonate ores)"
+      ],
+      "video": {
+        "title": "Metals and Non-metals — Metallurgy & Reactivity Series",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+10+Chemistry+Metals+and+Non+metals",
+        "duration": "50 mins"
+      },
+      "notes": {
+        "title": "Class 10 Ch 3 — Metals and Non-metals Notes",
+        "pdfFile": "class-10-ch3-metals-and-non-metals.pdf",
+        "pdfUrl": "/api/notes/class-10-ch3-metals-and-non-metals.pdf",
+        "pages": 5
+      },
+      "quiz": [
+        {
+          "question": "Which metal is liquid at room temperature?",
+          "options": ["Sodium", "Mercury", "Gallium", "Zinc"],
+          "correctIndex": 1,
+          "explanation": "Mercury (Hg) is the only metal that is liquid at standard room temperature."
+        },
+        {
+          "question": "Which pair of oxides are amphoteric in nature?",
+          "options": ["Na2O & K2O", "CO2 & SO2", "Al2O3 & ZnO", "CaO & MgO"],
+          "correctIndex": 2,
+          "explanation": "Aluminium oxide (Al2O3) and Zinc oxide (ZnO) react with both acids and bases."
+        },
+        {
+          "question": "Heating carbonate ores strongly in limited air is called:",
+          "options": ["Roasting", "Calcination", "Smelting", "Galvanisation"],
+          "correctIndex": 1,
+          "explanation": "Calcination converts carbonate ores into metal oxides by heating in limited air."
+        }
+      ]
+    },
+    {
+      "id": "c10-ch4",
+      "classId": "10",
+      "chapterNumber": 4,
+      "title": "Carbon and its Compounds",
+      "branch": "Organic",
+      "summary": "Explore covalent bonding, catenation, allotropes of carbon, homologous series, IUPAC nomenclature, ethanol/ethanoic acid reactions, and soaps vs. detergents.",
+      "topics": [
+        "Covalent bonding, tetravalency & catenation",
+        "Alkanes, alkenes, alkynes & functional groups",
+        "Combustion, oxidation, addition & substitution reactions",
+        "Ethanol, ethanoic acid, esterification & micelle action of soap"
+      ],
+      "formulas": [
+        "Alkanes: CnH2n+2 | Alkenes: CnH2n | Alkynes: CnH2n-2",
+        "Esterification: CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O",
+        "Saponification: Ester + NaOH → Sodium salt of acid + Alcohol"
+      ],
+      "video": {
+        "title": "Carbon and its Compounds — Nomenclature & Reactions",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+10+Chemistry+Carbon+and+its+Compounds",
+        "duration": "56 mins"
+      },
+      "notes": {
+        "title": "Class 10 Ch 4 — Carbon and its Compounds Notes",
+        "pdfFile": "class-10-ch4-carbon-and-its-compounds.pdf",
+        "pdfUrl": "/api/notes/class-10-ch4-carbon-and-its-compounds.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "How many covalent bonds are present in a molecule of ethane (C2H6)?",
+          "options": ["6", "7", "8", "5"],
+          "correctIndex": 1,
+          "explanation": "Ethane has 1 C–C single bond and 6 C–H single bonds, making 7 covalent bonds total."
+        },
+        {
+          "question": "Successive members of a homologous series differ by which unit?",
+          "options": ["–CH3", "–CH2–", "–C2H5", "–OH"],
+          "correctIndex": 1,
+          "explanation": "Consecutive homologues differ by a –CH2– group (14 u molecular mass)."
+        },
+        {
+          "question": "Which reagent oxidises ethanol to ethanoic acid?",
+          "options": ["Alkaline KMnO4", "Conc. H2SO4", "Nickel + H2", "NaOH"],
+          "correctIndex": 0,
+          "explanation": "Alkaline KMnO4 (or acidified K2Cr2O7) acts as a strong oxidising agent."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch1",
+      "classId": "11",
+      "chapterNumber": 1,
+      "title": "Some Basic Concepts of Chemistry",
+      "branch": "Physical",
+      "summary": "Master mole concept, stoichiometry, limiting reagent, empirical & molecular formulae, molarity, molality, and significant figures.",
+      "topics": [
+        "Significant figures & dimensional analysis",
+        "Mole concept, molar mass & STP volume (22.4 L)",
+        "Empirical vs. molecular formula calculations",
+        "Concentration terms: Molarity (M), Molality (m), Mole fraction (χ)"
+      ],
+      "formulas": [
+        "Molarity (M) = Moles of solute / Volume of solution (L)",
+        "Molality (m) = Moles of solute / Mass of solvent (kg)",
+        "M1V1 = M2V2 (Dilution formula)"
+      ],
+      "video": {
+        "title": "Mole Concept & Stoichiometry — Class 11 Ch 1",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Some+Basic+Concepts+of+Chemistry",
+        "duration": "58 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 1 — Some Basic Concepts Notes",
+        "pdfFile": "class-11-ch1-some-basic-concepts-of-chemistry.pdf",
+        "pdfUrl": "/api/notes/class-11-ch1-some-basic-concepts-of-chemistry.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "Which concentration term is independent of temperature?",
+          "options": ["Molarity", "Normality", "Molality", "Mass/volume %"],
+          "correctIndex": 2,
+          "explanation": "Molality depends only on masses (moles/kg solvent), which do not change with temperature."
+        },
+        {
+          "question": "How many moles are present in 49 g of H2SO4 (Molar mass = 98 g/mol)?",
+          "options": ["0.25 mol", "0.5 mol", "1.0 mol", "2.0 mol"],
+          "correctIndex": 1,
+          "explanation": "n = 49 / 98 = 0.5 mol."
+        },
+        {
+          "question": "If empirical formula is CH2O and molar mass is 180 g/mol, the molecular formula is:",
+          "options": ["C2H4O2", "C3H6O3", "C6H12O6", "C4H8O4"],
+          "correctIndex": 2,
+          "explanation": "Empirical mass of CH2O = 30. n = 180 / 30 = 6, giving C6H12O6."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch2",
+      "classId": "11",
+      "chapterNumber": 2,
+      "title": "Structure of Atom",
+      "branch": "Physical",
+      "summary": "Explore Planck's quantum theory, photoelectric effect, Bohr's H-atom spectrum, de Broglie wavelength, Heisenberg uncertainty, quantum numbers & Aufbau principle.",
+      "topics": [
+        "Electromagnetic spectrum, Planck's quantum theory & photoelectric effect",
+        "Bohr's model for hydrogen & Rydberg formula",
+        "de Broglie wave-particle duality & Heisenberg principle",
+        "Quantum numbers (n, l, m_l, m_s) & electronic configurations"
+      ],
+      "formulas": [
+        "E = hν = hc / λ",
+        "λ = h / (mv) (de Broglie wavelength)",
+        "Δx · Δp ≥ h / (4π) (Heisenberg Uncertainty Principle)"
+      ],
+      "video": {
+        "title": "Structure of Atom — Quantum Numbers & Orbitals",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Structure+of+Atom+Quantum+Numbers",
+        "duration": "62 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 2 — Structure of Atom Notes",
+        "pdfFile": "class-11-ch2-structure-of-atom.pdf",
+        "pdfUrl": "/api/notes/class-11-ch2-structure-of-atom.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "How many orbitals exist in the n = 3 shell?",
+          "options": ["3", "6", "9", "18"],
+          "correctIndex": 2,
+          "explanation": "Total orbitals in shell n = n^2 = 3^2 = 9 (one 3s, three 3p, five 3d)."
+        },
+        {
+          "question": "Which electronic configuration of Chromium (Z = 24) is correct?",
+          "options": ["[Ar] 3d4 4s2", "[Ar] 3d5 4s1", "[Ar] 3d6 4s0", "[Ar] 3d3 4s2"],
+          "correctIndex": 1,
+          "explanation": "Half-filled 3d5 subshell provides extra exchange energy and symmetry stability."
+        },
+        {
+          "question": "Which quantum number determines the shape of an orbital?",
+          "options": ["Principal (n)", "Azimuthal (l)", "Magnetic (m_l)", "Spin (m_s)"],
+          "correctIndex": 1,
+          "explanation": "Azimuthal quantum number l defines the subshell shape (l=0 spherical s, l=1 dumbbell p)."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch3",
+      "classId": "11",
+      "chapterNumber": 3,
+      "title": "Classification of Elements and Periodicity in Properties",
+      "branch": "Inorganic",
+      "summary": "Understand the modern periodic table (s, p, d, f blocks), IUPAC naming for Z > 100, and periodic trends in atomic radius, IE, EA, and electronegativity.",
+      "topics": [
+        "Modern periodic law & s, p, d, f block classification",
+        "Atomic, ionic radii & isoelectronic species",
+        "Ionisation enthalpy & exceptions (Be vs B, N vs O)",
+        "Electron gain enthalpy & electronegativity trends"
+      ],
+      "formulas": [
+        "Across a period (L → R): Atomic radius ↓, IE ↑, Electronegativity ↑",
+        "Down a group (T → B): Atomic radius ↑, IE ↓, Metallic character ↑",
+        "Isoelectronic radius ∝ 1 / Nuclear charge (Z)"
+      ],
+      "video": {
+        "title": "Periodic Classification & Trends — Class 11 Ch 3",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Periodicity+in+Properties",
+        "duration": "49 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 3 — Periodicity in Properties Notes",
+        "pdfFile": "class-11-ch3-periodicity-in-properties.pdf",
+        "pdfUrl": "/api/notes/class-11-ch3-periodicity-in-properties.pdf",
+        "pages": 5
+      },
+      "quiz": [
+        {
+          "question": "Which element has the most negative electron gain enthalpy in the periodic table?",
+          "options": ["Fluorine", "Chlorine", "Oxygen", "Nitrogen"],
+          "correctIndex": 1,
+          "explanation": "Chlorine has a more negative electron gain enthalpy than Fluorine due to less inter-electronic repulsion in 3p vs compact 2p."
+        },
+        {
+          "question": "Among N3-, O2-, F-, Na+, which has the largest ionic radius?",
+          "options": ["N3-", "O2-", "F-", "Na+"],
+          "correctIndex": 0,
+          "explanation": "All are isoelectronic (10 e-); N3- has the fewest protons (Z=7), so weakest nuclear pull and largest radius."
+        },
+        {
+          "question": "What is the IUPAC temporary symbol for atomic number 118?",
+          "options": ["Uuo", "Uup", "Uuh", "Uus"],
+          "correctIndex": 0,
+          "explanation": "1 = un, 1 = un, 8 = oct -> Ununoctium (Uuo), now named Oganesson (Og)."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch4",
+      "classId": "11",
+      "chapterNumber": 4,
+      "title": "Chemical Bonding and Molecular Structure",
+      "branch": "Inorganic",
+      "summary": "Master Lewis structures, VSEPR geometries, valence bond theory, hybridisation (sp, sp2, sp3, sp3d, sp3d2), MOT bond order, and hydrogen bonding.",
+      "topics": [
+        "Formal charge, dipole moment & Fajan's rules",
+        "VSEPR theory: shapes of molecules with lone pairs",
+        "Hybridisation & overlapping of orbitals",
+        "Molecular Orbital Theory (MOT) & bond order"
+      ],
+      "formulas": [
+        "Bond Order = ½ (Nb - Na)",
+        "Formal Charge = V - L - ½ B",
+        "Dipole Moment (μ) = q × d (Debye)"
+      ],
+      "video": {
+        "title": "Chemical Bonding — VSEPR, Hybridisation & MOT",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Chemical+Bonding+and+Molecular+Structure",
+        "duration": "65 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 4 — Chemical Bonding Notes",
+        "pdfFile": "class-11-ch4-chemical-bonding-and-molecular-structure.pdf",
+        "pdfUrl": "/api/notes/class-11-ch4-chemical-bonding-and-molecular-structure.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "What is the hybridisation and shape of SF6?",
+          "options": ["sp3d, Trigonal bipyramidal", "sp3d2, Octahedral", "sp3, Tetrahedral", "dsp2, Square planar"],
+          "correctIndex": 1,
+          "explanation": "SF6 has 6 bond pairs and 0 lone pairs -> sp3d2 hybridisation, Octahedral geometry."
+        },
+        {
+          "question": "According to MOT, why is O2 paramagnetic?",
+          "options": [
+            "Bond order is 2",
+            "It has 2 unpaired electrons in π*2p orbitals",
+            "It has an odd number of electrons",
+            "σ2p is lower than π2p"
+          ],
+          "correctIndex": 1,
+          "explanation": "O2 has two unpaired electrons in its degenerate π*2px and π*2py antibonding orbitals."
+        },
+        {
+          "question": "Which molecule has zero dipole moment despite having polar bonds?",
+          "options": ["NH3", "H2O", "BF3", "SO2"],
+          "correctIndex": 2,
+          "explanation": "BF3 is symmetrical trigonal planar, so its three bond dipoles cancel out to zero."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch5",
+      "classId": "11",
+      "chapterNumber": 5,
+      "title": "Thermodynamics",
+      "branch": "Physical",
+      "summary": "Learn First Law of Thermodynamics, enthalpy (ΔH), Hess's law, bond enthalpies, entropy (ΔS), Gibbs free energy (ΔG), and spontaneity criteria.",
+      "topics": [
+        "System, surroundings, state functions & extensive/intensive properties",
+        "First Law: ΔU = q + w, work in reversible & irreversible expansion",
+        "Enthalpy changes, Cp - Cv = R & Hess's Law",
+        "Entropy (ΔS) & Gibbs energy (ΔG = ΔH - TΔS)"
+      ],
+      "formulas": [
+        "ΔU = q + w (IUPAC sign convention)",
+        "ΔH = ΔU + ΔngRT",
+        "ΔG = ΔH - TΔS (Spontaneous when ΔG < 0)"
+      ],
+      "video": {
+        "title": "Chemical Thermodynamics — Enthalpy, Entropy & Gibbs Energy",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Thermodynamics",
+        "duration": "60 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 5 — Thermodynamics Notes",
+        "pdfFile": "class-11-ch5-thermodynamics.pdf",
+        "pdfUrl": "/api/notes/class-11-ch5-thermodynamics.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "For a reaction to be spontaneous at all temperatures, what must be the signs of ΔH and ΔS?",
+          "options": ["ΔH > 0, ΔS < 0", "ΔH < 0, ΔS > 0", "ΔH < 0, ΔS < 0", "ΔH > 0, ΔS > 0"],
+          "correctIndex": 1,
+          "explanation": "When ΔH < 0 and ΔS > 0, ΔG = ΔH - TΔS is always negative at every temperature T > 0."
+        },
+        {
+          "question": "Which of the following is an intensive property?",
+          "options": ["Mass", "Volume", "Enthalpy", "Temperature"],
+          "correctIndex": 3,
+          "explanation": "Temperature does not depend on the amount of matter in the system."
+        },
+        {
+          "question": "For an isothermal reversible expansion of an ideal gas, ΔU equals:",
+          "options": ["nRT", "0", "q + w > 0", "-w"],
+          "correctIndex": 1,
+          "explanation": "Internal energy U of an ideal gas depends only on temperature; isothermal means ΔT = 0, hence ΔU = 0."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch6",
+      "classId": "11",
+      "chapterNumber": 6,
+      "title": "Equilibrium",
+      "branch": "Physical",
+      "summary": "Cover chemical equilibrium (Kc, Kp), Le Chatelier's principle, ionic equilibrium, Arrhenius/Bronsted-Lowry/Lewis acids, pH, buffer solutions & Ksp.",
+      "topics": [
+        "Law of Mass Action, Kc, Kp & reaction quotient Q",
+        "Le Chatelier's Principle (pressure, temperature, concentration)",
+        "Acids & bases, pH of weak acids/bases & common ion effect",
+        "Buffer solutions & solubility product (Ksp)"
+      ],
+      "formulas": [
+        "Kp = Kc(RT)^Δng",
+        "ΔG° = -2.303 RT log10 K",
+        "Henderson-Hasselbalch: pH = pKa + log([Salt]/[Acid])"
+      ],
+      "video": {
+        "title": "Equilibrium — Kc, Kp, Le Chatelier & Ionic Equilibrium",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Equilibrium",
+        "duration": "64 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 6 — Equilibrium Notes",
+        "pdfFile": "class-11-ch6-equilibrium.pdf",
+        "pdfUrl": "/api/notes/class-11-ch6-equilibrium.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "In N2(g) + 3H2(g) ⇌ 2NH3(g), ΔH < 0. Increasing pressure shifts equilibrium towards:",
+          "options": ["Reactants (backward)", "Products (forward)", "No shift", "Depends on catalyst"],
+          "correctIndex": 1,
+          "explanation": "Forward direction has fewer gas moles (4 moles -> 2 moles), so high pressure favours NH3 formation."
+        },
+        {
+          "question": "What is the conjugate base of H2SO4?",
+          "options": ["SO4^2-", "HSO4^-", "H3SO4^+", "OH-"],
+          "correctIndex": 1,
+          "explanation": "Removing one H+ from H2SO4 yields its conjugate base HSO4^-."
+        },
+        {
+          "question": "Precipitation occurs when ionic product (Qsp) compared to Ksp is:",
+          "options": ["Qsp < Ksp", "Qsp = Ksp", "Qsp > Ksp", "Qsp = 0"],
+          "correctIndex": 2,
+          "explanation": "A salt precipitates only when the ionic product exceeds the solubility product (Qsp > Ksp)."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch7",
+      "classId": "11",
+      "chapterNumber": 7,
+      "title": "Redox Reactions",
+      "branch": "Inorganic",
+      "summary": "Assign oxidation numbers, identify oxidants & reductants, classify disproportionation reactions, and balance equations by ion-electron & oxidation number methods.",
+      "topics": [
+        "Classical & electronic concept of oxidation and reduction",
+        "Rules for calculating oxidation number",
+        "Types of redox reactions (combination, decomposition, disproportionation)",
+        "Balancing redox equations in acidic & basic media"
+      ],
+      "formulas": [
+        "OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons)",
+        "Disproportionation: same element both oxidised & reduced (e.g., Cl2 + 2OH- → Cl- + ClO- + H2O)",
+        "Oxidation number of Cr in Cr2O7^2- = +6"
+      ],
+      "video": {
+        "title": "Redox Reactions — Balancing & Oxidation Number",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Redox+Reactions",
+        "duration": "45 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 7 — Redox Reactions Notes",
+        "pdfFile": "class-11-ch7-redox-reactions.pdf",
+        "pdfUrl": "/api/notes/class-11-ch7-redox-reactions.pdf",
+        "pages": 5
+      },
+      "quiz": [
+        {
+          "question": "What is the oxidation number of Mn in KMnO4?",
+          "options": ["+4", "+5", "+6", "+7"],
+          "correctIndex": 3,
+          "explanation": "+1 + x + 4(-2) = 0 => x = +7."
+        },
+        {
+          "question": "Which reaction is a disproportionation reaction?",
+          "options": [
+            "2H2 + O2 → 2H2O",
+            "2H2O2 → 2H2O + O2",
+            "Zn + CuSO4 → ZnSO4 + Cu",
+            "CaCO3 → CaO + CO2"
+          ],
+          "correctIndex": 1,
+          "explanation": "In 2H2O2 → 2H2O + O2, oxygen changes from -1 to -2 (reduction) and 0 (oxidation)."
+        },
+        {
+          "question": "In H2O2, the oxidation state of oxygen is:",
+          "options": ["-2", "-1", "0", "+1"],
+          "correctIndex": 1,
+          "explanation": "Peroxides have an O–O linkage giving oxygen an oxidation state of -1."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch8",
+      "classId": "11",
+      "chapterNumber": 8,
+      "title": "Organic Chemistry: Some Basic Principles and Techniques",
+      "branch": "Organic",
+      "summary": "Build General Organic Chemistry (GOC) mastery: IUPAC nomenclature, isomerism, inductive, resonance & hyperconjugation effects, carbocations & purification.",
+      "topics": [
+        "IUPAC nomenclature of polyfunctional organic compounds",
+        "Structural & stereoisomerism",
+        "Electronic effects: Inductive (I), Resonance (R/M), Hyperconjugation",
+        "Reactive intermediates (carbocations, carbanions, free radicals) & Lassaigne's test"
+      ],
+      "formulas": [
+        "Carbocation stability: 3° > 2° > 1° > CH3+",
+        "Carbanion stability: CH3- > 1° > 2° > 3°",
+        "Hyperconjugation stability ∝ Number of α-Hydrogens"
+      ],
+      "video": {
+        "title": "General Organic Chemistry (GOC) & IUPAC — Class 11 Ch 8",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+General+Organic+Chemistry+IUPAC",
+        "duration": "68 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 8 — Basic Principles of Organic Chemistry Notes",
+        "pdfFile": "class-11-ch8-organic-chemistry-basic-principles.pdf",
+        "pdfUrl": "/api/notes/class-11-ch8-organic-chemistry-basic-principles.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "Which carbocation is the most stable?",
+          "options": ["CH3+", "CH3CH2+", "(CH3)2CH+", "(CH3)3C+"],
+          "correctIndex": 3,
+          "explanation": "(CH3)3C+ (tert-butyl carbocation) has 9 α-hydrogens for hyperconjugation and three +I methyl groups."
+        },
+        {
+          "question": "Lassaigne's extract is prepared using which metal to detect N, S, and halogens?",
+          "options": ["Potassium", "Sodium", "Magnesium", "Copper"],
+          "correctIndex": 1,
+          "explanation": "Sodium fusion converts covalent N, S, X into water-soluble ionic NaCN, Na2S, and NaX."
+        },
+        {
+          "question": "Which effect explains the stability of allylic and benzylic carbocations?",
+          "options": ["Inductive effect", "Resonance (Mesomeric) effect", "Electromeric effect", "Steric hindrance"],
+          "correctIndex": 1,
+          "explanation": "Delocalisation of positive charge through π-conjugation (resonance) strongly stabilises them."
+        }
+      ]
+    },
+    {
+      "id": "c11-ch9",
+      "classId": "11",
+      "chapterNumber": 9,
+      "title": "Hydrocarbons",
+      "branch": "Organic",
+      "summary": "Explore preparations & reactions of alkanes, alkenes, alkynes, and aromatic hydrocarbons (benzene), Markovnikov's rule, ozonolysis, and Huckel's rule.",
+      "topics": [
+        "Alkanes: Wurtz reaction, conformations (eclipsed vs staggered)",
+        "Alkenes: Geometrical isomerism, Markovnikov & peroxide effect, ozonolysis",
+        "Alkynes: Acidic character & Lindlar's catalyst",
+        "Benzene: Huckel (4n+2)π aromaticity & electrophilic substitution"
+      ],
+      "formulas": [
+        "Wurtz Reaction: 2R-X + 2Na —dry ether→ R-R + 2NaX",
+        "Huckel Rule for Aromaticity: Planar, cyclic, conjugated with (4n + 2)π electrons",
+        "Markovnikov Rule: H+ adds to C with more H atoms"
+      ],
+      "video": {
+        "title": "Hydrocarbons — Alkanes, Alkenes, Alkynes & Benzene",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Hydrocarbons",
+        "duration": "66 mins"
+      },
+      "notes": {
+        "title": "Class 11 Ch 9 — Hydrocarbons Notes",
+        "pdfFile": "class-11-ch9-hydrocarbons.pdf",
+        "pdfUrl": "/api/notes/class-11-ch9-hydrocarbons.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "Peroxide effect (anti-Markovnikov addition) is observed ONLY with:",
+          "options": ["HCl", "HBr", "HI", "HF"],
+          "correctIndex": 1,
+          "explanation": "Only HBr has both propagation steps exothermic in the free-radical peroxide mechanism."
+        },
+        {
+          "question": "Ozonolysis of ethene (CH2=CH2) followed by Zn/H2O yields:",
+          "options": ["Ethanal", "Methanal (Formaldehyde)", "Propanone", "Ethanol"],
+          "correctIndex": 1,
+          "explanation": "Cleaving CH2=CH2 produces two molecules of HCHO (methanal)."
+        },
+        {
+          "question": "How many π electrons are present in Benzene (C6H6)?",
+          "options": ["4", "6", "8", "10"],
+          "correctIndex": 1,
+          "explanation": "Benzene has 3 conjugated double bonds = 6π electrons (Huckel n = 1)."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch1",
+      "classId": "12",
+      "chapterNumber": 1,
+      "title": "Solutions",
+      "branch": "Physical",
+      "summary": "Master Henry's law, Raoult's law, ideal vs. non-ideal solutions, azeotropes, colligative properties (RLVP, ΔTb, ΔTf, osmotic pressure) & van't Hoff factor.",
+      "topics": [
+        "Henry's Law & Raoult's Law for volatile solutes",
+        "Ideal & non-ideal solutions, positive/negative deviations, azeotropes",
+        "Colligative properties: ΔTb, ΔTf, π = iCRT",
+        "Abnormal molar mass & van't Hoff factor (i)"
+      ],
+      "formulas": [
+        "p = KH · χ (Henry's Law)",
+        "ΔTb = i · Kb · m  |  ΔTf = i · Kf · m",
+        "Osmotic Pressure: π = i · C · R · T"
+      ],
+      "video": {
+        "title": "Solutions — Raoult's Law & Colligative Properties",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Solutions",
+        "duration": "58 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 1 — Solutions Notes",
+        "pdfFile": "class-12-ch1-solutions.pdf",
+        "pdfUrl": "/api/notes/class-12-ch1-solutions.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "What is the ideal van't Hoff factor (i) for 100% dissociated Al2(SO4)3?",
+          "options": ["2", "3", "4", "5"],
+          "correctIndex": 3,
+          "explanation": "Al2(SO4)3 dissociates into 2 Al3+ + 3 SO4^2- = 5 ions, so i = 5."
+        },
+        {
+          "question": "Which colligative property is best suited for determining molar mass of proteins/polymers?",
+          "options": ["Elevation in boiling point", "Depression in freezing point", "Osmotic pressure", "Relative lowering of vapour pressure"],
+          "correctIndex": 2,
+          "explanation": "Osmotic pressure has measurable magnitude even for dilute solutions at room temperature."
+        },
+        {
+          "question": "A mixture of ethanol and water shows which type of deviation from Raoult's law?",
+          "options": ["Ideal behaviour", "Positive deviation", "Negative deviation", "Zero deviation"],
+          "correctIndex": 1,
+          "explanation": "Ethanol-water H-bonds are weaker than pure ethanol/water interactions, causing higher vapour pressure (positive deviation)."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch2",
+      "classId": "12",
+      "chapterNumber": 2,
+      "title": "Electrochemistry",
+      "branch": "Physical",
+      "summary": "Understand galvanic cells, Nernst equation, ΔG° = -nFE°, molar conductivity, Kohlrausch's law, Faraday's laws of electrolysis, batteries & fuel cells.",
+      "topics": [
+        "Galvanic cell representation & standard electrode potential",
+        "Nernst equation & equilibrium constant Kc",
+        "Conductance, molar conductivity (Λm) & Kohlrausch's Law",
+        "Faraday's laws of electrolysis, dry cell, lead storage & H2-O2 fuel cell"
+      ],
+      "formulas": [
+        "Nernst (298 K): E_cell = E°_cell - (0.0591 / n) log Q",
+        "ΔG° = -n F E°_cell",
+        "Λ°m(AxBy) = x λ°(A^y+) + y λ°(B^x-)"
+      ],
+      "video": {
+        "title": "Electrochemistry — Nernst Equation & Kohlrausch's Law",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Electrochemistry",
+        "duration": "65 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 2 — Electrochemistry Notes",
+        "pdfFile": "class-12-ch2-electrochemistry.pdf",
+        "pdfUrl": "/api/notes/class-12-ch2-electrochemistry.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "How many Faradays are required to reduce 1 mole of MnO4^- to Mn^2+?",
+          "options": ["1 F", "3 F", "5 F", "7 F"],
+          "correctIndex": 2,
+          "explanation": "Mn changes from +7 in MnO4^- to +2 in Mn^2+, requiring 5 electrons = 5 Faradays."
+        },
+        {
+          "question": "On dilution, molar conductivity (Λm) of both strong and weak electrolytes:",
+          "options": ["Decreases", "Increases", "Remains constant", "Becomes zero"],
+          "correctIndex": 1,
+          "explanation": "Λm increases on dilution due to reduced inter-ionic attraction (strong) and increased degree of dissociation α (weak)."
+        },
+        {
+          "question": "In a galvanic cell, oxidation always takes place at the:",
+          "options": ["Cathode", "Anode", "Salt bridge", "Electrolyte"],
+          "correctIndex": 1,
+          "explanation": "LOAN rule: Left Oxidation Anode Negative (in a galvanic cell)."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch3",
+      "classId": "12",
+      "chapterNumber": 3,
+      "title": "Chemical Kinetics",
+      "branch": "Physical",
+      "summary": "Analyze rate of reaction, order vs. molecularity, integrated rate laws for zero & first-order reactions, half-life, and Arrhenius activation energy.",
+      "topics": [
+        "Average & instantaneous rate, rate law & rate constant units",
+        "Order vs. molecularity & pseudo-first-order reactions",
+        "Integrated rate equations & half-life (t1/2) for 0 and 1st order",
+        "Arrhenius equation, activation energy (Ea) & effect of catalyst"
+      ],
+      "formulas": [
+        "First-order: k = (2.303 / t) log([R]0 / [R])  |  t1/2 = 0.693 / k",
+        "Zero-order: [R] = [R]0 - kt  |  t1/2 = [R]0 / (2k)",
+        "Arrhenius: k = A · e^(-Ea / RT)"
+      ],
+      "video": {
+        "title": "Chemical Kinetics — First Order & Arrhenius Equation",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Chemical+Kinetics",
+        "duration": "55 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 3 — Chemical Kinetics Notes",
+        "pdfFile": "class-12-ch3-chemical-kinetics.pdf",
+        "pdfUrl": "/api/notes/class-12-ch3-chemical-kinetics.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "What is the unit of rate constant k for a first-order reaction?",
+          "options": ["mol L^-1 s^-1", "s^-1", "L mol^-1 s^-1", "L^2 mol^-2 s^-1"],
+          "correctIndex": 1,
+          "explanation": "General unit of k is (mol L^-1)^(1-n) s^-1. For n = 1, unit is s^-1."
+        },
+        {
+          "question": "For a first-order reaction, half-life (t1/2) is:",
+          "options": [
+            "Directly proportional to [R]0",
+            "Inversely proportional to [R]0",
+            "Independent of initial concentration [R]0",
+            "Proportional to [R]0^2"
+          ],
+          "correctIndex": 2,
+          "explanation": "t1/2 = 0.693 / k does not contain [R]0."
+        },
+        {
+          "question": "How does a catalyst increase the rate of a reaction?",
+          "options": [
+            "Increases ΔH",
+            "Lowers activation energy (Ea)",
+            "Shifts equilibrium constant K",
+            "Increases temperature"
+          ],
+          "correctIndex": 1,
+          "explanation": "A catalyst provides an alternate pathway with lower activation energy Ea."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch4",
+      "classId": "12",
+      "chapterNumber": 4,
+      "title": "The d- and f-Block Elements",
+      "branch": "Inorganic",
+      "summary": "Explore electronic configurations, variable oxidation states, magnetic moment, catalytic activity, coloured ions, K2Cr2O7 & KMnO4, and lanthanoid contraction.",
+      "topics": [
+        "3d transition series properties & variable oxidation states",
+        "Magnetic moment (μ = √n(n+2) BM) & coloured complex formation",
+        "Preparation & oxidising reactions of K2Cr2O7 and KMnO4",
+        "Lanthanoid & Actinoid contraction and its consequences"
+      ],
+      "formulas": [
+        "Spin-only magnetic moment: μ = √(n(n + 2)) BM",
+        "Cr2O7^2- + 14H+ + 6Fe^2+ → 2Cr^3+ + 6Fe^3+ + 7H2O",
+        "MnO4^- + 8H+ + 5Fe^2+ → Mn^2+ + 5Fe^3+ + 4H2O"
+      ],
+      "video": {
+        "title": "d- and f-Block Elements — KMnO4, K2Cr2O7 & Lanthanoids",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+d+and+f+Block+Elements",
+        "duration": "54 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 4 — d- and f-Block Elements Notes",
+        "pdfFile": "class-12-ch4-d-and-f-block-elements.pdf",
+        "pdfUrl": "/api/notes/class-12-ch4-d-and-f-block-elements.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "Which 3d element is NOT regarded as a transition element due to completely filled d10 in ground and common +2 state?",
+          "options": ["Copper (Cu)", "Zinc (Zn)", "Iron (Fe)", "Nickel (Ni)"],
+          "correctIndex": 1,
+          "explanation": "Zn (3d10 4s2) and Zn2+ (3d10) have completely filled d-orbitals."
+        },
+        {
+          "question": "Calculate the spin-only magnetic moment of Fe^2+ (Z = 26):",
+          "options": ["2.83 BM", "3.87 BM", "4.90 BM", "5.92 BM"],
+          "correctIndex": 2,
+          "explanation": "Fe2+ is 3d6 with 4 unpaired electrons: √(4×6) = √24 ≈ 4.90 BM."
+        },
+        {
+          "question": "Lanthanoid contraction is caused by poor shielding of nuclear charge by:",
+          "options": ["4d electrons", "4f electrons", "5p electrons", "6s electrons"],
+          "correctIndex": 1,
+          "explanation": "4f orbitals have diffused shapes and very poor shielding, causing steady decrease in atomic/ionic radii."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch5",
+      "classId": "12",
+      "chapterNumber": 5,
+      "title": "Coordination Compounds",
+      "branch": "Inorganic",
+      "summary": "Learn Werner's theory, IUPAC naming of coordination entities, structural & stereoisomerism, Valence Bond Theory, and Crystal Field Splitting (Δo, Δt).",
+      "topics": [
+        "Werner's theory, ligands & coordination number",
+        "IUPAC nomenclature of coordination complexes",
+        "Isomerism: linkage, coordination, ionisation, geometrical & optical",
+        "VBT (inner vs outer orbital) & Crystal Field Theory (CFT)"
+      ],
+      "formulas": [
+        "Δt = (4 / 9) Δo",
+        "Spectrochemical series: I- < Br- < Cl- < F- < OH- < H2O < NH3 < en < CN- < CO",
+        "CFSE (octahedral) = (-0.4 t2g + 0.6 eg) Δo"
+      ],
+      "video": {
+        "title": "Coordination Compounds — IUPAC, VBT & Crystal Field Theory",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Coordination+Compounds",
+        "duration": "62 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 5 — Coordination Compounds Notes",
+        "pdfFile": "class-12-ch5-coordination-compounds.pdf",
+        "pdfUrl": "/api/notes/class-12-ch5-coordination-compounds.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "What is the coordination number of Co in [Co(en)2Cl2]+?",
+          "options": ["3", "4", "6", "5"],
+          "correctIndex": 2,
+          "explanation": "Ethylenediamine (en) is bidentate (2×2 = 4) plus two Cl- ligands = 6."
+        },
+        {
+          "question": "Which complex is diamagnetic and square planar?",
+          "options": ["[NiCl4]2-", "[Ni(CN)4]2-", "[FeF6]3-", "[CoF6]3-"],
+          "correctIndex": 1,
+          "explanation": "CN- is a strong-field ligand causing pairing in Ni2+ (3d8) -> dsp2 hybridisation, square planar, diamagnetic."
+        },
+        {
+          "question": "What type of isomerism is shown by [Co(NH3)5(NO2)]Cl2 and [Co(NH3)5(ONO)]Cl2?",
+          "options": ["Ionisation", "Linkage", "Hydrate", "Coordination"],
+          "correctIndex": 1,
+          "explanation": "NO2- is an ambidentate ligand coordinating through N (nitro) or O (nitrito)."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch6",
+      "classId": "12",
+      "chapterNumber": 6,
+      "title": "Haloalkanes and Haloarenes",
+      "branch": "Organic",
+      "summary": "Compare SN1 vs. SN2 nucleophilic substitution mechanisms, optical activity & chirality, elimination (Zaitsev rule), Wurtz-Fittig, and haloarene resonance.",
+      "topics": [
+        "Preparation: Darzens, Finkelstein & Swarts reactions",
+        "SN1 (racemisation, 3°>2°>1°) vs SN2 (inversion, 1°>2°>3°)",
+        "Optical isomerism, chiral carbon & enantiomers",
+        "Haloarenes: low reactivity & electrophilic substitution"
+      ],
+      "formulas": [
+        "SN2 reactivity: CH3X > 1° > 2° > 3° (Walden inversion)",
+        "SN1 reactivity: 3° > 2° > 1° > CH3X (Carbocation intermediate)",
+        "Finkelstein: R-X + NaI —acetone→ R-I + NaX"
+      ],
+      "video": {
+        "title": "Haloalkanes & Haloarenes — SN1 vs SN2 & Name Reactions",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Haloalkanes+and+Haloarenes",
+        "duration": "60 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 6 — Haloalkanes and Haloarenes Notes",
+        "pdfFile": "class-12-ch6-haloalkanes-and-haloarenes.pdf",
+        "pdfUrl": "/api/notes/class-12-ch6-haloalkanes-and-haloarenes.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "Which alkyl halide undergoes SN2 reaction fastest?",
+          "options": ["(CH3)3C-Br", "(CH3)2CH-Br", "CH3CH2-Br", "CH3-Br"],
+          "correctIndex": 3,
+          "explanation": "SN2 prefers least steric hindrance, so CH3-Br reacts fastest."
+        },
+        {
+          "question": "Swarts reaction is used to prepare:",
+          "options": ["Alkyl iodides", "Alkyl fluorides", "Aryl chlorides", "Grignard reagents"],
+          "correctIndex": 1,
+          "explanation": "Heating alkyl chloride/bromide with AgF, Hg2F2, CoF2, or SbF3 yields alkyl fluorides."
+        },
+        {
+          "question": "Chlorobenzene is less reactive towards nucleophilic substitution than chloroethane mainly due to:",
+          "options": [
+            "Inductive effect only",
+            "Partial double bond character of C–Cl bond by resonance",
+            "Higher molecular mass",
+            "Hydrogen bonding"
+          ],
+          "correctIndex": 1,
+          "explanation": "Resonance delocalises Cl lone pairs into the benzene ring, strengthening the C–Cl bond."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch7",
+      "classId": "12",
+      "chapterNumber": 7,
+      "title": "Alcohols, Phenols and Ethers",
+      "branch": "Organic",
+      "summary": "Master hydroboration-oxidation, Lucas test, acidity of phenols, Kolbe & Reimer-Tiemann reactions, dehydration of alcohols, and Williamson ether synthesis.",
+      "topics": [
+        "Preparation from alkenes, carbonyls & Grignard reagents",
+        "Lucas test (3° > 2° > 1°) & dehydration mechanisms",
+        "Phenol acidity, Kolbe's & Reimer-Tiemann reactions",
+        "Williamson synthesis of ethers & reaction with HI"
+      ],
+      "formulas": [
+        "Reimer-Tiemann: Phenol + CHCl3 + aq. NaOH → Salicylaldehyde",
+        "Kolbe's Reaction: Phenol + NaOH + CO2 → Salicylic acid",
+        "Williamson Synthesis: R-ONa + R'-X → R-O-R' + NaX"
+      ],
+      "video": {
+        "title": "Alcohols, Phenols & Ethers — Name Reactions & Mechanisms",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Alcohols+Phenols+and+Ethers",
+        "duration": "61 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 7 — Alcohols, Phenols and Ethers Notes",
+        "pdfFile": "class-12-ch7-alcohols-phenols-and-ethers.pdf",
+        "pdfUrl": "/api/notes/class-12-ch7-alcohols-phenols-and-ethers.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "Lucas reagent (conc. HCl + anhydrous ZnCl2) gives immediate turbidity with:",
+          "options": ["1° alcohol", "2° alcohol", "3° alcohol", "Phenol"],
+          "correctIndex": 2,
+          "explanation": "Tertiary alcohols form stable 3° carbocations instantly, producing immediate cloudiness."
+        },
+        {
+          "question": "Which is the strongest acid among the following?",
+          "options": ["Ethanol", "Phenol", "p-Nitrophenol", "p-Cresol"],
+          "correctIndex": 2,
+          "explanation": "The –NO2 group (-R, -I) strongly stabilises the phenoxide ion, making p-nitrophenol most acidic."
+        },
+        {
+          "question": "To prepare tert-butyl methyl ether by Williamson synthesis, the best reactants are:",
+          "options": [
+            "(CH3)3C-Br + CH3ONa",
+            "(CH3)3C-ONa + CH3Br",
+            "(CH3)3C-OH + CH3OH",
+            "CH3Br + NaOH"
+          ],
+          "correctIndex": 1,
+          "explanation": "Use 1° alkyl halide (CH3Br) and 3° alkoxide ((CH3)3C-ONa) to avoid elimination."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch8",
+      "classId": "12",
+      "chapterNumber": 8,
+      "title": "Aldehydes, Ketones and Carboxylic Acids",
+      "branch": "Organic",
+      "summary": "Cover Rosenmund & Stephen reductions, nucleophilic addition, Tollens' & Fehling's tests, Aldol condensation, Cannizzaro reaction, and HVZ reaction.",
+      "topics": [
+        "Preparation: Rosenmund, Stephen, Etard & Friedel-Crafts acylation",
+        "Nucleophilic addition reactivity (Aldehydes > Ketones)",
+        "Aldol condensation & Cannizzaro reaction",
+        "Acidity of carboxylic acids & Hell-Volhard-Zelinsky (HVZ) reaction"
+      ],
+      "formulas": [
+        "Aldol: 2CH3CHO —dil. NaOH→ CH3CH(OH)CH2CHO —Δ→ CH3CH=CHCHO",
+        "Cannizzaro (no α-H): 2HCHO + conc. NaOH → CH3OH + HCOONa",
+        "Acidity order: CF3COOH > CCl3COOH > HCOOH > CH3COOH"
+      ],
+      "video": {
+        "title": "Aldehydes, Ketones & Carboxylic Acids — Aldol & Cannizzaro",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Aldehydes+Ketones+and+Carboxylic+Acids",
+        "duration": "70 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 8 — Aldehydes, Ketones & Carboxylic Acids Notes",
+        "pdfFile": "class-12-ch8-aldehydes-ketones-carboxylic-acids.pdf",
+        "pdfUrl": "/api/notes/class-12-ch8-aldehydes-ketones-carboxylic-acids.pdf",
+        "pages": 7
+      },
+      "quiz": [
+        {
+          "question": "Which compound undergoes Cannizzaro reaction?",
+          "options": ["Acetaldehyde", "Acetone", "Benzaldehyde", "Propanal"],
+          "correctIndex": 2,
+          "explanation": "Benzaldehyde (C6H5CHO) has no α-hydrogen, so it undergoes Cannizzaro disproportionation in conc. alkali."
+        },
+        {
+          "question": "Which test distinguishes between Ethanal (CH3CHO) and Propanone (CH3COCH3)?",
+          "options": ["2,4-DNP test", "Iodoform test", "Tollens' reagent test", "Sodium bicarbonate test"],
+          "correctIndex": 2,
+          "explanation": "Both give 2,4-DNP and iodoform, but only aldehydes (ethanal) give silver mirror with Tollens' reagent."
+        },
+        {
+          "question": "Clemmensen reduction converts >C=O to >CH2 using:",
+          "options": ["NH2NH2 / KOH", "Zn-Hg / conc. HCl", "LiAlH4", "H2 / Pd-BaSO4"],
+          "correctIndex": 1,
+          "explanation": "Zn-Hg with conc. HCl is Clemmensen reduction; NH2NH2/KOH is Wolff-Kishner."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch9",
+      "classId": "12",
+      "chapterNumber": 9,
+      "title": "Amines",
+      "branch": "Organic",
+      "summary": "Study Gabriel phthalimide synthesis, Hoffmann bromamide degradation, basicity of amines in gas vs. aqueous phase, Hinsberg test, carbylamine & diazonium salts.",
+      "topics": [
+        "Preparation: Gabriel phthalimide & Hoffmann bromamide reactions",
+        "Basicity order of 1°, 2°, 3° amines in aqueous & gas phases",
+        "Hinsberg reagent (C6H5SO2Cl) & Carbylamine test",
+        "Benzene diazonium chloride: Sandmeyer, Gattermann & azo coupling"
+      ],
+      "formulas": [
+        "Hoffmann Bromamide: R-CONH2 + Br2 + 4NaOH → R-NH2 + Na2CO3 + 2NaBr + 2H2O",
+        "Aqueous basicity (Methyl): 2° > 1° > 3° > NH3",
+        "Aqueous basicity (Ethyl): 2° > 3° > 1° > NH3"
+      ],
+      "video": {
+        "title": "Amines & Diazonium Salts — Basicity & Name Reactions",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Amines",
+        "duration": "55 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 9 — Amines Notes",
+        "pdfFile": "class-12-ch9-amines.pdf",
+        "pdfUrl": "/api/notes/class-12-ch9-amines.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "Which reaction gives a primary amine with one carbon atom LESS than the starting amide?",
+          "options": ["Gabriel phthalimide", "Hoffmann bromamide degradation", "Carbylamine reaction", "Sandmeyer reaction"],
+          "correctIndex": 1,
+          "explanation": "Hoffmann bromamide removes the carbonyl carbon as carbonate, yielding R-NH2."
+        },
+        {
+          "question": "Carbylamine test (CHCl3 + alc. KOH) is given ONLY by:",
+          "options": ["1° amines", "2° amines", "3° amines", "Quaternary ammonium salts"],
+          "correctIndex": 0,
+          "explanation": "Only primary (aliphatic or aromatic) amines form foul-smelling isocyanides (R-NC)."
+        },
+        {
+          "question": "In aqueous solution, which methylamine is the strongest base?",
+          "options": ["CH3NH2", "(CH3)2NH", "(CH3)3N", "NH3"],
+          "correctIndex": 1,
+          "explanation": "Combined +I, solvation, and steric effects give (CH3)2NH (2°) > CH3NH2 (1°) > (CH3)3N (3°) > NH3."
+        }
+      ]
+    },
+    {
+      "id": "c12-ch10",
+      "classId": "12",
+      "chapterNumber": 10,
+      "title": "Biomolecules",
+      "branch": "Organic",
+      "summary": "Explore carbohydrates (glucose, fructose, glycosidic linkages), amino acids & zwitterions, protein structures, enzymes, vitamins, and DNA/RNA nucleic acids.",
+      "topics": [
+        "Monosaccharides, disaccharides (sucrose, maltose, lactose) & polysaccharides",
+        "Amino acids, zwitterion & peptide bonds",
+        "Primary, secondary (α-helix, β-pleated), tertiary & quaternary proteins",
+        "Vitamins (water vs fat soluble) & DNA vs RNA nucleic acids"
+      ],
+      "formulas": [
+        "Glucose + 5(CH3CO)2O → Glucose pentaacetate (confirms 5 –OH groups)",
+        "Sucrose (non-reducing) —invertase→ Glucose + Fructose",
+        "DNA bases: A=T, G≡C  |  RNA has Uracil (U) instead of Thymine (T)"
+      ],
+      "video": {
+        "title": "Biomolecules — Carbohydrates, Proteins & Nucleic Acids",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Biomolecules",
+        "duration": "52 mins"
+      },
+      "notes": {
+        "title": "Class 12 Ch 10 — Biomolecules Notes",
+        "pdfFile": "class-12-ch10-biomolecules.pdf",
+        "pdfUrl": "/api/notes/class-12-ch10-biomolecules.pdf",
+        "pages": 6
+      },
+      "quiz": [
+        {
+          "question": "Which disaccharide is a non-reducing sugar?",
+          "options": ["Maltose", "Lactose", "Sucrose", "Cellobiose"],
+          "correctIndex": 2,
+          "explanation": "In sucrose, both reducing groups (C1 of α-D-glucose and C2 of β-D-fructose) are tied in the glycosidic bond."
+        },
+        {
+          "question": "Which nitrogenous base is present in RNA but NOT in DNA?",
+          "options": ["Adenine", "Guanine", "Cytosine", "Uracil"],
+          "correctIndex": 3,
+          "explanation": "RNA contains Uracil (U) in place of Thymine (T)."
+        },
+        {
+          "question": "Deficiency of Vitamin C causes:",
+          "options": ["Rickets", "Scurvy", "Beri-beri", "Night blindness"],
+          "correctIndex": 1,
+          "explanation": "Vitamin C (ascorbic acid) deficiency leads to bleeding gums (Scurvy)."
+        }
+      ]
+    }
+  ]
+}

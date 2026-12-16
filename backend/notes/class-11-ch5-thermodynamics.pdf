@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2880 >>
+stream
+0.05 0.14 0.24 rg 40 735 532 70 re f
+0.13 0.83 0.93 rg 40 735 532 4 re f
+BT /F2 16 Tf 1 1 1 rg 56 778 Td (CHEMISTRY BY NAND KISHORE SHIVHARE) Tj ET
+BT /F1 11 Tf 0.65 0.90 0.96 rg 56 755 Td (Class 11  |  Chapter 5: Thermodynamics  \(Physical Chemistry\)) Tj ET
+0.06 0.45 0.56 rg 40 686 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 690 Td (1. Chapter Overview) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 46 674 Td (Learn First Law of Thermodynamics, enthalpy \(Delta H\), Hess's law, bond) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 46 660 Td (enthalpies, entropy \(Delta S\), Gibbs free energy \(Delta G\), and spontaneity) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 46 646 Td (criteria.) Tj ET
+0.06 0.45 0.56 rg 40 610 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 614 Td (2. Key Topics Covered) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 598 Td (1. System, surroundings, state functions & extensive/intensive properties) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 584 Td (2. First Law: Delta U = q + w, work in reversible & irreversible expansion) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 570 Td (3. Enthalpy changes, Cp - Cv = R & Hess's Law) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.22 rg 50 556 Td (4. Entropy \(Delta S\) & Gibbs energy \(Delta G = Delta H - TDelta S\)) Tj ET
+0.06 0.45 0.56 rg 40 520 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 524 Td (3. Important Formulas, Laws & Reactions) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 50 508 Td (* Delta U = q + w \(IUPAC sign convention\)) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 50 494 Td (* Delta H = Delta U + Delta ngRT) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 50 480 Td (* Delta G = Delta H - TDelta S \(Spontaneous when Delta G < 0\)) Tj ET
+0.06 0.45 0.56 rg 40 444 532 1.2 re f
+BT /F2 12 Tf 0.05 0.24 0.36 rg 42 448 Td (4. Self-Check Practice Questions) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 432 Td (Q1. For a reaction to be spontaneous at all temperatures, what must be the signs) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 418 Td (of Delta H and Delta S?) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 404 Td (\(A\) Delta H > 0, Delta S < 0 \(B\) Delta H < 0, Delta S > 0 \(C\) Delta H < 0, Delta S) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 390 Td (< 0 \(D\) Delta H > 0, Delta S > 0) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 374 Td (Q2. Which of the following is an intensive property?) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 360 Td (\(A\) Mass \(B\) Volume \(C\) Enthalpy \(D\) Temperature) Tj ET
+BT /F2 10 Tf 0.12 0.16 0.22 rg 46 344 Td (Q3. For an isothermal reversible expansion of an ideal gas, Delta U equals:) Tj ET
+BT /F1 9 Tf 0.12 0.16 0.22 rg 56 330 Td (\(A\) nRT \(B\) 0 \(C\) q + w > 0 \(D\) -w) Tj ET
+BT /F2 9.5 Tf 0.06 0.45 0.36 rg 46 308 Td (Answer Key ->  Q1: B   |   Q2: D   |   Q3: B) Tj ET
+0.85 0.88 0.92 rg 40 44 532 0.8 re f
+BT /F1 8.5 Tf 0.38 0.44 0.52 rg 42 30 Td (Prepared for Class 11 Students  |  Chemistry by Nand Kishore Shivhare) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3328
+%%EOF
