@@ -1,4 +1,5 @@
 import { X, ExternalLink, Download, FileText } from "lucide-react";
+import { resolveApiUrl } from "../api";
 
 /**
  * Embedded PDF viewer modal so students can view notes directly on the page
@@ -6,6 +7,8 @@ import { X, ExternalLink, Download, FileText } from "lucide-react";
  */
 export default function PdfViewerModal({ chapter, onClose }) {
   if (!chapter) return null;
+
+  const pdfHref = resolveApiUrl(chapter.notes.pdfUrl);
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
@@ -17,7 +20,7 @@ export default function PdfViewerModal({ chapter, onClose }) {
           </div>
           <div className="modal-header-actions">
             <a
-              href={chapter.notes.pdfUrl}
+              href={pdfHref}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary btn-sm"
@@ -26,7 +29,7 @@ export default function PdfViewerModal({ chapter, onClose }) {
               <span>Open Tab</span>
             </a>
             <a
-              href={chapter.notes.pdfUrl}
+              href={pdfHref}
               download={chapter.notes.pdfFile}
               className="btn-secondary btn-sm"
             >
@@ -42,7 +45,7 @@ export default function PdfViewerModal({ chapter, onClose }) {
         <div className="pdf-frame-wrap">
           <iframe
             title={chapter.notes.title}
-            src={chapter.notes.pdfUrl}
+            src={pdfHref}
             className="pdf-iframe"
           />
         </div>

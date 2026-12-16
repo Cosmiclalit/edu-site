@@ -13,6 +13,7 @@ import {
   Sparkles,
   Award,
 } from "lucide-react";
+import { resolveApiUrl } from "../api";
 
 /**
  * Chapter detail view presenting the three core resources:
@@ -39,6 +40,7 @@ export default function ChapterDetail({
 
   if (!chapter) return null;
 
+  const pdfHref = resolveApiUrl(chapter.notes.pdfUrl);
   const quiz = chapter.quiz || [];
   const answeredCount = Object.keys(selectedAnswers).length;
   const correctCount = quiz.reduce(
@@ -179,7 +181,7 @@ export default function ChapterDetail({
 
           <div className="resource-card-actions notes-actions-stack">
             <a
-              href={chapter.notes.pdfUrl}
+              href={pdfHref}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdf-open"
@@ -199,7 +201,7 @@ export default function ChapterDetail({
                 <span>Preview Here</span>
               </button>
               <a
-                href={chapter.notes.pdfUrl}
+                href={pdfHref}
                 download={chapter.notes.pdfFile}
                 className="btn-secondary btn-sm"
               >

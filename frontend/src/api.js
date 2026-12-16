@@ -1,6 +1,16 @@
 import fallbackData from "./data/curriculumFallback.json";
 
-const API_BASE = "/api";
+const API_ORIGIN = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
+const API_BASE = `${API_ORIGIN}/api`;
+
+/**
+ * Resolves relative backend asset URLs (like PDF notes) against VITE_API_URL in production.
+ */
+export function resolveApiUrl(pathOrUrl) {
+  if (!pathOrUrl) return "";
+  if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
+  return `${API_ORIGIN}${pathOrUrl.startsWith("/") ? "" : "/"}${pathOrUrl}`;
+}
 
 /**
  * Fetches server health and returns true if Node.js backend is reachable.
