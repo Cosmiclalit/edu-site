@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo } from "react";
+import { ShieldCheck } from "lucide-react";
 import {
   checkBackendHealth,
   fetchClasses,
@@ -55,6 +56,11 @@ export default function App() {
     [chaptersByClass]
   );
 
+  const allPracticals = useMemo(
+    () => Object.values(practicalsByClass).flat(),
+    [practicalsByClass]
+  );
+
   const currentClassInfo = useMemo(
     () => classes.find((c) => c.id === selectedClassId) || null,
     [classes, selectedClassId]
@@ -87,8 +93,32 @@ export default function App() {
     });
   };
 
+  const handlePracticalSaved = (updatedPractical) => {
+    setPracticalsByClass((prev) => {
+      const list = prev[updatedPractical.classId] || [];
+      return {
+        ...prev,
+        [updatedPractical.classId]: list.map((p) =>
+          p.id === updatedPractical.id ? updatedPractical : p
+        ),
+      };
+    });
+  };
+
   return (
     <div className="app-shell">
+      <div className="top-right-admin-bar">
+        <button
+          type="button"
+          className="top-admin-btn"
+          onClick={() => setEditorOpen(true)}
+          title="Admin Portal (Teacher Login)"
+        >
+          <ShieldCheck size={18} />
+          <span>Admin</span>
+        </button>
+      </div>
+
       <main className={`page-main ${!currentClassInfo ? "page-main-centered" : ""}`}>
         <section className="nk-hero-banner" aria-label="Welcome">
           <h1 className="hero-nk-title">
@@ -129,13 +159,6 @@ export default function App() {
             10, 11 &amp; 12
           </span>
           <div className="footer-right">
-            <button
-              type="button"
-              className="footer-edit-link"
-              onClick={() => setEditorOpen(true)}
-            >
-              Teacher Edit
-            </button>
             <span className={`api-badge ${backendOnline ? "online" : "offline"}`}>
               <span className="api-dot" />
               {backendOnline ? "Live Server" : "Offline Preview"}
@@ -153,8 +176,10 @@ export default function App() {
         isOpen={editorOpen}
         chapter={null}
         allChapters={allChapters}
+        allPracticals={allPracticals}
         onClose={() => setEditorOpen(false)}
         onSaved={handleChapterSaved}
+        onPracticalSaved={handlePracticalSaved}
       />
     </div>
   );

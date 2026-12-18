@@ -106,17 +106,70 @@ export async function fetchChapterDetail(chapterId) {
 }
 
 /**
+ * Signs in the admin user (Nand Kishore Shivhare Sir) and returns a session token.
+ */
+export async function adminLogin(email, password) {
+  const res = await fetch(`${API_BASE}/admin/login`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email, password }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data.error || "Invalid email or password");
+  }
+  return data;
+}
+
+/**
+ * Verifies an existing admin token with the Node.js backend.
+ */
+export async function verifyAdminSession(token) {
+  const res = await fetch(`${API_BASE}/admin/verify`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!res.ok) return { valid: false };
+  return await res.json();
+}
+
+/**
  * Updates a chapter's YouTube URL or PDF notes info via the Node.js backend.
  */
-export async function updateChapterResources(chapterId, payload) {
+export async function updateChapterResources(chapterId, payload, token) {
   const res = await fetch(`${API_BASE}/chapters/${chapterId}`, {
     method: "PUT",
-    headers: { "Content-Type": "application/json" },
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${token}`,
+    },
     body: JSON.stringify(payload),
   });
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));
-    throw new Error(err.error || "Could not update chapter (ensure Node backend is running)");
+    throw new Error(
+      err.error || "Could not update chapter (ensure Node backend is running)"
+    );
+  }
+  return await res.json();
+}
+
+/**
+ * Updates a practical's YouTube URL or PDF notes info via the Node.js backend.
+ */
+export async function updatePracticalResources(practicalId, payload, token) {
+  const res = await fetch(`${API_BASE}/practicals/${practicalId}`, {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify(payload),
+  });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(
+      err.error || "Could not update practical (ensure Node backend is running)"
+    );
   }
   return await res.json();
 }

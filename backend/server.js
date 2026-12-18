@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,6 +12,13 @@ const app = express();
 const PORT = process.env.PORT || 5001;
 const FRONTEND_URL =
   process.env.FRONTEND_URL || "https://edu-site-kappa-navy.vercel.app";
+const ADMIN_EMAIL = (
+  process.env.ADMIN_EMAIL || "nkshivhare@chemistry.in"
+).toLowerCase();
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "Shivhare@2026";
+const ADMIN_SECRET =
+  process.env.ADMIN_SECRET ||
+  crypto.createHash("sha256").update(`${ADMIN_EMAIL}:${ADMIN_PASSWORD}`).digest("hex");
 const DATA_PATH = path.join(__dirname, "data", "curriculum.json");
 const NOTES_DIR = path.join(__dirname, "notes");
 const FRONTEND_DIST = path.join(__dirname, "..", "frontend", "dist");
@@ -32,6 +40,80 @@ function loadCurriculum() {
 function saveCurriculum(data) {
   fs.writeFileSync(DATA_PATH, JSON.stringify(data, null, 2), "utf-8");
 }
+
+/**
+ * Signs a short-lived admin session token with HMAC-SHA256.
+ */
+function signAdminToken(email) {
+  const payload = Buffer.from(
+    JSON.stringify({ email, exp: Date.now() + 12 * 60 * 60 * 1000 })
+  ).toString("base64url");
+  const sig = crypto
+    .createHmac("sha256", ADMIN_SECRET)
+    .update(payload)
+    .digest("base64url");
+  return `${payload}.${sig}`;
+}
+
+/**
+ * Verifies an admin session token and returns its payload or null.
+ */
+function verifyAdminToken(token) {
+  if (!token || typeof token !== "string") return null;
+  const parts = token.split(".");
+  if (parts.length !== 2) return null;
+  const [payload, sig] = parts;
+  const expectedSig = crypto
+    .createHmac("sha256", ADMIN_SECRET)
+    .update(payload)
+    .digest("base64url");
+  const a = Buffer.from(sig);
+  const b = Buffer.from(expectedSig);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
+  try {
+    const parsed = JSON.parse(Buffer.from(payload, "base64url").toString("utf-8"));
+    if (!parsed.exp || Date.now() > parsed.exp) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Express middleware requiring a valid admin bearer token.
+ */
+function requireAdmin(req, res, next) {
+  const authHeader = req.headers.authorization || "";
+  const token = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
+  const verified = verifyAdminToken(token);
+  if (!verified) {
+    return res
+      .status(401)
+      .json({ error: "Admin login required to update content" });
+  }
+  req.admin = verified;
+  next();
+}
+
+app.post("/api/admin/login", (req, res) => {
+  const email = String(req.body?.email || "").trim().toLowerCase();
+  const password = String(req.body?.password || "");
+
+  if (!email || !password) {
+    return res.status(400).json({ error: "Email and password are required" });
+  }
+
+  if (email !== ADMIN_EMAIL || password !== ADMIN_PASSWORD) {
+    return res.status(401).json({ error: "Invalid email or password" });
+  }
+
+  const token = signAdminToken(email);
+  res.json({ token, email });
+});
+
+app.get("/api/admin/verify", requireAdmin, (req, res) => {
+  res.json({ valid: true, email: req.admin.email });
+});
 
 app.get("/api/health", (_req, res) => {
   const data = loadCurriculum();
@@ -120,9 +202,9 @@ app.get("/api/chapters/:chapterId", (req, res) => {
 });
 
 /**
- * Updates a chapter's YouTube URL, notes title/PDF filename, or summary (Teacher Editor).
+ * Updates a chapter's YouTube URL or PDF notes metadata (Admin only).
  */
-app.put("/api/chapters/:chapterId", (req, res) => {
+app.put("/api/chapters/:chapterId", requireAdmin, (req, res) => {
   const { chapterId } = req.params;
   const data = loadCurriculum();
   const idx = data.chapters.findIndex((ch) => ch.id === chapterId);
@@ -167,6 +249,58 @@ app.put("/api/chapters/:chapterId", (req, res) => {
   saveCurriculum(data);
 
   res.json({ chapter: updated });
+});
+
+/**
+ * Updates a Class 11/12 practical's YouTube URL or PDF notes metadata (Admin only).
+ */
+app.put("/api/practicals/:practicalId", requireAdmin, (req, res) => {
+  const { practicalId } = req.params;
+  const data = loadCurriculum();
+  const practicals = data.practicals || [];
+  const idx = practicals.findIndex((pr) => pr.id === practicalId);
+
+  if (idx === -1) {
+    return res.status(404).json({ error: "Practical not found" });
+  }
+
+  const existing = practicals[idx];
+  const { youtubeUrl, videoTitle, videoDuration, notesTitle, pdfFile } =
+    req.body ?? {};
+
+  const updated = {
+    ...existing,
+    video: {
+      ...existing.video,
+      ...(typeof youtubeUrl === "string" && youtubeUrl.trim()
+        ? { youtubeUrl: youtubeUrl.trim() }
+        : {}),
+      ...(typeof videoTitle === "string" && videoTitle.trim()
+        ? { title: videoTitle.trim() }
+        : {}),
+      ...(typeof videoDuration === "string" && videoDuration.trim()
+        ? { duration: videoDuration.trim() }
+        : {}),
+    },
+    notes: {
+      ...existing.notes,
+      ...(typeof notesTitle === "string" && notesTitle.trim()
+        ? { title: notesTitle.trim() }
+        : {}),
+      ...(typeof pdfFile === "string" && pdfFile.trim()
+        ? {
+            pdfFile: path.basename(pdfFile.trim()),
+            pdfUrl: `/api/notes/${encodeURIComponent(path.basename(pdfFile.trim()))}`,
+          }
+        : {}),
+    },
+  };
+
+  practicals[idx] = updated;
+  data.practicals = practicals;
+  saveCurriculum(data);
+
+  res.json({ practical: updated });
 });
 
 /**
