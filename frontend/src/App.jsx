@@ -1,7 +1,6 @@
 import { useState, useEffect, useMemo } from "react";
 import { ShieldCheck } from "lucide-react";
 import {
-  checkBackendHealth,
   fetchClasses,
   fetchClassChapters,
 } from "./api";
@@ -19,7 +18,6 @@ export default function App() {
   const [selectedClassId, setSelectedClassId] = useState(null);
   const [activeTab, setActiveTab] = useState("courses"); // "courses" | "practical"
   const [loading, setLoading] = useState(true);
-  const [backendOnline, setBackendOnline] = useState(false);
 
   const [pdfPreviewItem, setPdfPreviewItem] = useState(null);
   const [editorOpen, setEditorOpen] = useState(false);
@@ -27,11 +25,7 @@ export default function App() {
   useEffect(() => {
     const loadData = async () => {
       setLoading(true);
-      const [health, clsRes] = await Promise.all([
-        checkBackendHealth(),
-        fetchClasses(),
-      ]);
-      setBackendOnline(Boolean(health.online));
+      const clsRes = await fetchClasses();
       const loadedClasses = clsRes.classes || [];
       setClasses(loadedClasses);
 
@@ -124,7 +118,8 @@ export default function App() {
       <main className={`page-main ${!currentClassInfo ? "page-main-centered" : ""}`}>
         <section className="nk-hero-banner" aria-label="Welcome">
           <h1 className="hero-nk-title">
-            Chemistry by Nand Kishore Shivhare Sir
+            Chemistry by{" "}
+            <span className="hero-name-blue">Nand Kishore Shivhare Sir</span>
           </h1>
           <TypewriterText />
         </section>
@@ -153,21 +148,6 @@ export default function App() {
           </>
         )}
       </main>
-
-      <footer className="site-footer">
-        <div className="footer-inner">
-          <span>
-            Chemistry by <strong>Nand Kishore Shivhare Sir</strong> · Classes 9,
-            10, 11 &amp; 12
-          </span>
-          <div className="footer-right">
-            <span className={`api-badge ${backendOnline ? "online" : "offline"}`}>
-              <span className="api-dot" />
-              {backendOnline ? "Live Server" : "Offline Preview"}
-            </span>
-          </div>
-        </div>
-      </footer>
 
       <PdfViewerModal
         chapter={pdfPreviewItem}

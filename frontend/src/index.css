@@ -286,6 +286,10 @@ button {
   color: #111827;
 }
 
+.hero-name-blue {
+  color: #2563eb;
+}
+
 .typewriter-line {
   margin: 0.85rem 0 0;
   min-height: 2.8rem;
