@@ -12,17 +12,14 @@ import {
 } from "lucide-react";
 import {
   adminLogin,
-  verifyAdminSession,
   updateChapterResources,
   updatePracticalResources,
 } from "../api";
 
-const ADMIN_TOKEN_KEY = "chem_nks_admin_token_v1";
-const ADMIN_EMAIL_KEY = "chem_nks_admin_email_v1";
-
 /**
  * Protected Admin Portal modal: requires Nand Kishore Shivhare Sir's
- * email & password before allowing edits to video links and PDF notes.
+ * email & password. Auth state is kept strictly in memory so closing or
+ * reloading the site logs out immediately.
  */
 export default function TeacherEditorModal({
   isOpen,
@@ -33,10 +30,8 @@ export default function TeacherEditorModal({
   onSaved,
   onPracticalSaved,
 }) {
-  const [token, setToken] = useState(() => sessionStorage.getItem(ADMIN_TOKEN_KEY) || "");
-  const [adminEmail, setAdminEmail] = useState(
-    () => sessionStorage.getItem(ADMIN_EMAIL_KEY) || ""
-  );
+  const [token, setToken] = useState("");
+  const [adminEmail, setAdminEmail] = useState("");
 
   // Login form state
   const [emailInput, setEmailInput] = useState("");
@@ -56,20 +51,27 @@ export default function TeacherEditorModal({
   const [saving, setSaving] = useState(false);
   const [status, setStatus] = useState(null);
 
-  // Verify saved token when modal opens
+  // Ensure any previously stored session is cleared and auto-logout on page close
   useEffect(() => {
-    if (!isOpen || !token) return;
-    verifyAdminSession(token)
-      .then((res) => {
-        if (!res?.valid) {
-          sessionStorage.removeItem(ADMIN_TOKEN_KEY);
-          sessionStorage.removeItem(ADMIN_EMAIL_KEY);
-          setToken("");
-          setAdminEmail("");
-        }
-      })
-      .catch(() => {});
-  }, [isOpen, token]);
+    try {
+      sessionStorage.removeItem("chem_nks_admin_token_v1");
+      sessionStorage.removeItem("chem_nks_admin_email_v1");
+    } catch {
+      // Ignore storage restrictions
+    }
+
+    const clearSession = () => {
+      setToken("");
+      setAdminEmail("");
+    };
+
+    window.addEventListener("pagehide", clearSession);
+    window.addEventListener("beforeunload", clearSession);
+    return () => {
+      window.removeEventListener("pagehide", clearSession);
+      window.removeEventListener("beforeunload", clearSession);
+    };
+  }, []);
 
   const populateFields = (item) => {
     if (!item) return;
@@ -100,10 +102,9 @@ export default function TeacherEditorModal({
     setAuthError("");
     try {
       const data = await adminLogin(emailInput, passwordInput);
-      sessionStorage.setItem(ADMIN_TOKEN_KEY, data.token);
-      sessionStorage.setItem(ADMIN_EMAIL_KEY, data.email);
       setToken(data.token);
       setAdminEmail(data.email);
+      setEmailInput("");
       setPasswordInput("");
     } catch (err) {
       setAuthError(err.message || "Invalid email or password");
@@ -113,8 +114,6 @@ export default function TeacherEditorModal({
   };
 
   const handleLogout = () => {
-    sessionStorage.removeItem(ADMIN_TOKEN_KEY);
-    sessionStorage.removeItem(ADMIN_EMAIL_KEY);
     setToken("");
     setAdminEmail("");
     setStatus(null);
@@ -209,7 +208,7 @@ export default function TeacherEditorModal({
               <input
                 type="email"
                 required
-                autoComplete="email"
+                autoComplete="off"
                 value={emailInput}
                 onChange={(e) => setEmailInput(e.target.value)}
                 placeholder="Enter your admin email"
@@ -222,7 +221,7 @@ export default function TeacherEditorModal({
                 <input
                   type={showPassword ? "text" : "password"}
                   required
-                  autoComplete="current-password"
+                  autoComplete="off"
                   value={passwordInput}
                   onChange={(e) => setPasswordInput(e.target.value)}
                   placeholder="Enter password"

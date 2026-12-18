@@ -111,10 +111,6 @@ app.post("/api/admin/login", (req, res) => {
   res.json({ token, email });
 });
 
-app.get("/api/admin/verify", requireAdmin, (req, res) => {
-  res.json({ valid: true, email: req.admin.email });
-});
-
 app.get("/api/health", (_req, res) => {
   const data = loadCurriculum();
   res.json({
@@ -186,38 +182,16 @@ app.get("/api/classes/:classId/chapters", (req, res) => {
 });
 
 /**
- * Returns full details for a single chapter (video, PDF notes, formulas, quiz).
+ * Applies editable video and PDF notes fields onto a chapter or practical item.
  */
-app.get("/api/chapters/:chapterId", (req, res) => {
-  const { chapterId } = req.params;
-  const data = loadCurriculum();
-  const chapter = data.chapters.find((ch) => ch.id === chapterId);
+function applyResourceUpdate(existing, body = {}) {
+  const { youtubeUrl, videoTitle, videoDuration, notesTitle, pdfFile } = body;
+  const cleanPdf =
+    typeof pdfFile === "string" && pdfFile.trim()
+      ? path.basename(pdfFile.trim())
+      : null;
 
-  if (!chapter) {
-    return res.status(404).json({ error: "Chapter not found" });
-  }
-
-  const classInfo = data.classes.find((c) => c.id === chapter.classId);
-  res.json({ chapter, classInfo });
-});
-
-/**
- * Updates a chapter's YouTube URL or PDF notes metadata (Admin only).
- */
-app.put("/api/chapters/:chapterId", requireAdmin, (req, res) => {
-  const { chapterId } = req.params;
-  const data = loadCurriculum();
-  const idx = data.chapters.findIndex((ch) => ch.id === chapterId);
-
-  if (idx === -1) {
-    return res.status(404).json({ error: "Chapter not found" });
-  }
-
-  const existing = data.chapters[idx];
-  const { youtubeUrl, videoTitle, videoDuration, notesTitle, pdfFile } =
-    req.body ?? {};
-
-  const updated = {
+  return {
     ...existing,
     video: {
       ...existing.video,
@@ -236,15 +210,29 @@ app.put("/api/chapters/:chapterId", requireAdmin, (req, res) => {
       ...(typeof notesTitle === "string" && notesTitle.trim()
         ? { title: notesTitle.trim() }
         : {}),
-      ...(typeof pdfFile === "string" && pdfFile.trim()
+      ...(cleanPdf
         ? {
-            pdfFile: path.basename(pdfFile.trim()),
-            pdfUrl: `/api/notes/${encodeURIComponent(path.basename(pdfFile.trim()))}`,
+            pdfFile: cleanPdf,
+            pdfUrl: `/api/notes/${encodeURIComponent(cleanPdf)}`,
           }
         : {}),
     },
   };
+}
 
+/**
+ * Updates a chapter's YouTube URL or PDF notes metadata (Admin only).
+ */
+app.put("/api/chapters/:chapterId", requireAdmin, (req, res) => {
+  const { chapterId } = req.params;
+  const data = loadCurriculum();
+  const idx = data.chapters.findIndex((ch) => ch.id === chapterId);
+
+  if (idx === -1) {
+    return res.status(404).json({ error: "Chapter not found" });
+  }
+
+  const updated = applyResourceUpdate(data.chapters[idx], req.body);
   data.chapters[idx] = updated;
   saveCurriculum(data);
 
@@ -264,38 +252,7 @@ app.put("/api/practicals/:practicalId", requireAdmin, (req, res) => {
     return res.status(404).json({ error: "Practical not found" });
   }
 
-  const existing = practicals[idx];
-  const { youtubeUrl, videoTitle, videoDuration, notesTitle, pdfFile } =
-    req.body ?? {};
-
-  const updated = {
-    ...existing,
-    video: {
-      ...existing.video,
-      ...(typeof youtubeUrl === "string" && youtubeUrl.trim()
-        ? { youtubeUrl: youtubeUrl.trim() }
-        : {}),
-      ...(typeof videoTitle === "string" && videoTitle.trim()
-        ? { title: videoTitle.trim() }
-        : {}),
-      ...(typeof videoDuration === "string" && videoDuration.trim()
-        ? { duration: videoDuration.trim() }
-        : {}),
-    },
-    notes: {
-      ...existing.notes,
-      ...(typeof notesTitle === "string" && notesTitle.trim()
-        ? { title: notesTitle.trim() }
-        : {}),
-      ...(typeof pdfFile === "string" && pdfFile.trim()
-        ? {
-            pdfFile: path.basename(pdfFile.trim()),
-            pdfUrl: `/api/notes/${encodeURIComponent(path.basename(pdfFile.trim()))}`,
-          }
-        : {}),
-    },
-  };
-
+  const updated = applyResourceUpdate(practicals[idx], req.body);
   practicals[idx] = updated;
   data.practicals = practicals;
   saveCurriculum(data);

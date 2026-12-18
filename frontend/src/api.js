@@ -17,20 +17,6 @@ export function resolveApiUrl(pathOrUrl) {
 }
 
 /**
- * Fetches server health and returns true if Node.js backend is reachable.
- */
-export async function checkBackendHealth() {
-  try {
-    const res = await fetch(`${API_BASE}/health`);
-    if (!res.ok) return { online: false };
-    const data = await res.json();
-    return { online: true, ...data };
-  } catch {
-    return { online: false };
-  }
-}
-
-/**
  * Fetches all class sections (Class 9, 10, 11, 12).
  */
 export async function fetchClasses() {
@@ -52,56 +38,20 @@ export async function fetchClasses() {
 }
 
 /**
- * Fetches chapters for a specific class ID with optional search & branch filters.
+ * Fetches chapters and practicals for a specific class ID.
  */
-export async function fetchClassChapters(classId, { q = "", branch = "All" } = {}) {
-  const params = new URLSearchParams();
-  if (q.trim()) params.set("q", q.trim());
-  if (branch && branch !== "All") params.set("branch", branch);
-
+export async function fetchClassChapters(classId) {
   try {
-    const queryStr = params.toString() ? `?${params.toString()}` : "";
-    const res = await fetch(`${API_BASE}/classes/${classId}/chapters${queryStr}`);
+    const res = await fetch(`${API_BASE}/classes/${classId}/chapters`);
     if (!res.ok) throw new Error("Failed to load chapters");
     return await res.json();
   } catch {
     const classInfo = fallbackData.classes.find((c) => c.id === classId);
-    let chapters = fallbackData.chapters.filter((ch) => ch.classId === classId);
-    if (branch && branch !== "All") {
-      chapters = chapters.filter(
-        (ch) => ch.branch.toLowerCase() === branch.toLowerCase()
-      );
-    }
-    if (q.trim()) {
-      const term = q.trim().toLowerCase();
-      chapters = chapters.filter(
-        (ch) =>
-          ch.title.toLowerCase().includes(term) ||
-          ch.summary.toLowerCase().includes(term) ||
-          ch.topics.some((t) => t.toLowerCase().includes(term))
-      );
-    }
+    const chapters = fallbackData.chapters.filter((ch) => ch.classId === classId);
     const practicals = (fallbackData.practicals || []).filter(
       (pr) => pr.classId === classId
     );
     return { classInfo, chapters, practicals, offlineFallback: true };
-  }
-}
-
-/**
- * Fetches a single chapter by ID.
- */
-export async function fetchChapterDetail(chapterId) {
-  try {
-    const res = await fetch(`${API_BASE}/chapters/${chapterId}`);
-    if (!res.ok) throw new Error("Chapter not found");
-    return await res.json();
-  } catch {
-    const chapter = fallbackData.chapters.find((ch) => ch.id === chapterId);
-    const classInfo = chapter
-      ? fallbackData.classes.find((c) => c.id === chapter.classId)
-      : null;
-    return { chapter, classInfo, offlineFallback: true };
   }
 }
 
@@ -119,17 +69,6 @@ export async function adminLogin(email, password) {
     throw new Error(data.error || "Invalid email or password");
   }
   return data;
-}
-
-/**
- * Verifies an existing admin token with the Node.js backend.
- */
-export async function verifyAdminSession(token) {
-  const res = await fetch(`${API_BASE}/admin/verify`, {
-    headers: { Authorization: `Bearer ${token}` },
-  });
-  if (!res.ok) return { valid: false };
-  return await res.json();
 }
 
 /**
