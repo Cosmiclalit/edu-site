@@ -5,6 +5,7 @@ import {
   fetchClasses,
   fetchClassChapters,
 } from "./api";
+import AtomWidget from "./components/AtomWidget";
 import TypewriterText from "./components/TypewriterText";
 import ClassGrid from "./components/ClassGrid";
 import ClassSectionPanel from "./components/ClassSectionPanel";
@@ -108,6 +109,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <div className="top-right-admin-bar">
+        <AtomWidget />
         <button
           type="button"
           className="top-admin-btn"

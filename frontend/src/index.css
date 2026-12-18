@@ -21,7 +21,11 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100%;
-  background-color: #ffffff;
+  background: radial-gradient(circle at 15% 15%, #ffffff 0%, transparent 45%),
+    radial-gradient(circle at 85% 20%, rgba(196, 181, 253, 0.45) 0%, transparent 48%),
+    radial-gradient(circle at 50% 85%, rgba(221, 214, 254, 0.55) 0%, transparent 55%),
+    linear-gradient(135deg, #ffffff 0%, #f5f3ff 42%, #ede9fe 76%, #ffffff 100%);
+  background-attachment: fixed;
   color: var(--text-primary);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -41,31 +45,221 @@ button {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: #ffffff;
+  background: transparent;
 }
 
-/* Top-Right Admin Portal Button */
+/* Top Bar: Rotating Atom on Left, Admin Portal on Right */
 .top-right-admin-bar {
   max-width: 1260px;
   width: 100%;
   margin: 0 auto;
-  padding: 0.9rem 1.25rem 0;
+  padding: 1rem 1.25rem 0;
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left Rotating Atom Widget */
+.left-atom-badge {
+  position: relative;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.atom-halo {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.35), transparent 70%);
+  opacity: 0.25;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.left-atom-badge:hover {
+  transform: scale(1.08);
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 26px rgba(139, 92, 246, 0.55), 0 0 48px rgba(167, 139, 250, 0.35);
+}
+
+.left-atom-badge:hover .atom-halo {
+  opacity: 1;
+  transform: scale(1.18);
+}
+
+.atom-nucleus {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  z-index: 3;
+  animation: rotateNucleus 4s linear infinite;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.45);
+  transition: box-shadow 0.3s ease;
+}
+
+.left-atom-badge:hover .atom-nucleus {
+  animation-duration: 1.8s;
+  box-shadow: 0 0 18px rgba(124, 58, 237, 0.85), 0 0 30px rgba(167, 139, 250, 0.7);
+}
+
+.nuc-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.n1 {
+  top: 1px;
+  left: 6px;
+  background: #7c3aed;
+}
+
+.n2 {
+  bottom: 1px;
+  left: 2px;
+  background: #a855f7;
+}
+
+.n3 {
+  bottom: 2px;
+  right: 1px;
+  background: #4f46e5;
+}
+
+.n4 {
+  top: 6px;
+  right: 2px;
+  background: #c084fc;
+}
+
+.atom-ring {
+  position: absolute;
+  width: 68px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.6px solid rgba(124, 58, 237, 0.45);
+  transition: border-color 0.3s ease, filter 0.3s ease;
+}
+
+.left-atom-badge:hover .atom-ring {
+  border-color: rgba(124, 58, 237, 0.9);
+  filter: drop-shadow(0 0 6px rgba(139, 92, 246, 0.65));
+}
+
+.ring-a {
+  animation: orbitA 3.6s linear infinite;
+}
+
+.ring-b {
+  animation: orbitB 4.4s linear infinite;
+}
+
+.ring-c {
+  animation: orbitC 5.2s linear infinite;
+}
+
+.left-atom-badge:hover .ring-a {
+  animation-duration: 1.8s;
+}
+
+.left-atom-badge:hover .ring-b {
+  animation-duration: 2.2s;
+}
+
+.left-atom-badge:hover .ring-c {
+  animation-duration: 2.6s;
+}
+
+.atom-electron {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  border-radius: 50%;
+  background: #7c3aed;
+  box-shadow: 0 0 6px rgba(124, 58, 237, 0.7);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.el-b {
+  background: #2563eb;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.7);
+}
+
+.el-c {
+  background: #9333ea;
+  box-shadow: 0 0 6px rgba(147, 51, 234, 0.7);
+}
+
+.left-atom-badge:hover .atom-electron {
+  transform: scale(1.25);
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.95), 0 0 20px rgba(192, 132, 252, 0.85);
+}
+
+@keyframes rotateNucleus {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitA {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitB {
+  from {
+    transform: rotate(60deg);
+  }
+  to {
+    transform: rotate(420deg);
+  }
+}
+
+@keyframes orbitC {
+  from {
+    transform: rotate(-60deg);
+  }
+  to {
+    transform: rotate(300deg);
+  }
 }
 
 .top-admin-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.45rem 0.9rem;
+  padding: 0.45rem 0.95rem;
   border-radius: 999px;
-  border: 1px solid #e5e7eb;
-  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   color: #374151;
   font-size: 0.84rem;
   font-weight: 600;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.08);
   transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease;
 }
 
@@ -158,10 +352,12 @@ button {
   align-items: stretch;
   justify-content: space-between;
   min-height: 215px;
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
   border-radius: 16px;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 8px 26px rgba(109, 40, 217, 0.07);
   cursor: pointer;
   transform-style: preserve-3d;
   transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
@@ -305,11 +501,13 @@ button {
 
 /* Expanded Single-Page Class Content Panel */
 .class-detail-panel {
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
   border-radius: 16px;
   padding: 1.5rem;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 8px 28px rgba(109, 40, 217, 0.08);
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
@@ -779,8 +977,10 @@ button {
 
 /* Footer */
 .site-footer {
-  border-top: 1px solid #f1f5f9;
-  background: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .footer-inner {
