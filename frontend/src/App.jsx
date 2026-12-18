@@ -1,10 +1,10 @@
 import { useState, useEffect, useMemo } from "react";
-import { FlaskConical } from "lucide-react";
 import {
   checkBackendHealth,
   fetchClasses,
   fetchClassChapters,
 } from "./api";
+import TypewriterText from "./components/TypewriterText";
 import ClassGrid from "./components/ClassGrid";
 import ClassSectionPanel from "./components/ClassSectionPanel";
 import PdfViewerModal from "./components/PdfViewerModal";
@@ -62,7 +62,11 @@ export default function App() {
 
   const handleSelectClass = (classId, tab = "courses") => {
     setSelectedClassId(classId);
-    setActiveTab(tab === "practical" && (classId === "11" || classId === "12") ? "practical" : "courses");
+    setActiveTab(
+      tab === "practical" && (classId === "11" || classId === "12")
+        ? "practical"
+        : "courses"
+    );
     setTimeout(() => {
       const el = document.getElementById("selected-class-panel");
       if (el) {
@@ -85,23 +89,14 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <header className="site-header">
-        <div className="header-inner">
-          <div className="brand-wrap">
-            <span className="brand-icon-box">
-              <FlaskConical size={20} />
-            </span>
-            <div>
-              <h1 className="site-title">Chemistry by Nand Kishore Shivhare</h1>
-              <p className="site-subtitle">
-                Class 9, 10, 11 &amp; 12 · Courses, YouTube Videos, Notes &amp; Practicals
-              </p>
-            </div>
-          </div>
-        </div>
-      </header>
+      <main className={`page-main ${!currentClassInfo ? "page-main-centered" : ""}`}>
+        <section className="nk-hero-banner" aria-label="Welcome">
+          <h1 className="hero-nk-title">
+            Chemistry by Nand Kishore Shivhare Sir
+          </h1>
+          <TypewriterText />
+        </section>
 
-      <main className="page-main">
         {loading ? (
           <div className="loading-state">Loading classes...</div>
         ) : (
@@ -130,7 +125,8 @@ export default function App() {
       <footer className="site-footer">
         <div className="footer-inner">
           <span>
-            Chemistry by <strong>Nand Kishore Shivhare</strong>
+            Chemistry by <strong>Nand Kishore Shivhare Sir</strong> · Classes 9,
+            10, 11 &amp; 12
           </span>
           <div className="footer-right">
             <button

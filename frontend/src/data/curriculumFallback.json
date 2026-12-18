@@ -62,260 +62,96 @@
       "id": "c9-ch1",
       "classId": "9",
       "chapterNumber": 1,
-      "title": "Matter in Our Surroundings",
-      "branch": "Physical",
-      "summary": "Explore the particulate nature of matter, states of matter (solid, liquid, gas), interconversion by temperature and pressure, and latent heat.",
+      "title": "Exploring Mixture and Their Separation",
+      "branch": "General",
+      "summary": "Understand pure substances vs mixtures, types of mixtures, and separation techniques including filtration, evaporation, centrifugation, distillation, and chromatography.",
       "topics": [
-        "Characteristics of particles of matter",
-        "States of matter & intermolecular forces",
-        "Sublimation, latent heat & evaporation",
-        "Kelvin-Celsius temperature conversion"
+        "Homogeneous and heterogeneous mixtures",
+        "Filtration, evaporation and crystallisation",
+        "Separating funnel, centrifugation and sublimation",
+        "Distillation, fractional distillation and chromatography"
       ],
       "formulas": [
-        "T(K) = t(°C) + 273.15",
-        "Latent heat of fusion of ice ≈ 3.34 × 10^5 J/kg",
-        "Rate of evaporation ∝ Surface Area × Temperature × Wind Speed"
+        "Concentration (Mass %) = (Mass of solute / Mass of solution) x 100",
+        "Rf value (Chromatography) = Distance moved by solute / Distance moved by solvent"
       ],
       "video": {
-        "title": "Matter in Our Surroundings — Complete Lecture",
-        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Matter+in+Our+Surroundings+Nand+Kishore+Shivhare",
-        "duration": "38 mins"
+        "title": "Class 9 Ch 1 — Exploring Mixture and Their Separation",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Exploring+Mixture+and+Their+Separation",
+        "duration": "40 mins"
       },
       "notes": {
-        "title": "Class 9 Ch 1 — Matter in Our Surroundings Notes",
-        "pdfFile": "class-9-ch1-matter-in-our-surroundings.pdf",
-        "pdfUrl": "/api/notes/class-9-ch1-matter-in-our-surroundings.pdf",
+        "title": "Class 9 Ch 1 — Exploring Mixture and Their Separation Notes",
+        "pdfFile": "class-9-ch1-exploring-mixture-and-their-separation.pdf",
+        "pdfUrl": "/api/notes/class-9-ch1-exploring-mixture-and-their-separation.pdf",
         "pages": 4
       },
       "quiz": [
-        {
-          "question": "Which process converts a solid directly into gas without passing through the liquid state?",
-          "options": [
-            "Condensation",
-            "Sublimation",
-            "Vaporisation",
-            "Fusion"
-          ],
-          "correctIndex": 1,
-          "explanation": "Sublimation is the direct transition from solid to gas (e.g., camphor, naphthalene, dry ice)."
-        },
-        {
-          "question": "Convert 25°C to the Kelvin scale:",
-          "options": [
-            "248 K",
-            "273 K",
-            "298 K",
-            "310 K"
-          ],
-          "correctIndex": 2,
-          "explanation": "T(K) = 25 + 273 = 298 K."
-        },
-        {
-          "question": "Why does evaporation cause cooling?",
-          "options": [
-            "Particles release heat to air",
-            "Particles absorb latent heat from the surroundings",
-            "Atmospheric pressure increases",
-            "Density of liquid increases"
-          ],
-          "correctIndex": 1,
-          "explanation": "High-energy surface molecules absorb energy from the surroundings to overcome intermolecular forces."
-        }
+
       ]
     },
     {
       "id": "c9-ch2",
       "classId": "9",
       "chapterNumber": 2,
-      "title": "Is Matter Around Us Pure?",
-      "branch": "General",
-      "summary": "Distinguish pure substances (elements and compounds) from mixtures, solutions, suspensions, colloids, and physical vs. chemical changes.",
+      "title": "Chemistry Journey Inside Atom",
+      "branch": "Inorganic",
+      "summary": "Journey inside the atom to discover electrons, protons, neutrons, Thomson, Rutherford and Bohr atomic models, shells, valency, and isotopes.",
       "topics": [
-        "Pure substances vs. homogeneous & heterogeneous mixtures",
-        "True solutions, colloids & Tyndall effect",
-        "Concentration of a solution (mass/mass %, mass/volume %)",
-        "Physical and chemical changes"
+        "Discovery of electron, proton and neutron",
+        "Thomson plum-pudding and Rutherford nuclear model",
+        "Bohr energy shells (K, L, M, N) and 2n^2 rule",
+        "Atomic number, mass number, isotopes and isobars"
       ],
       "formulas": [
-        "Mass % = (Mass of solute / Mass of solution) × 100",
-        "Mass by volume % = (Mass of solute / Volume of solution) × 100",
-        "Solution = Solute + Solvent"
+        "Max electrons in shell n = 2n^2",
+        "Mass Number (A) = Protons (Z) + Neutrons (N)"
       ],
       "video": {
-        "title": "Is Matter Around Us Pure? — Full Concept Video",
-        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Is+Matter+Around+Us+Pure",
-        "duration": "42 mins"
+        "title": "Class 9 Ch 2 — Chemistry Journey Inside Atom",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Journey+Inside+Atom+Structure+of+Atom",
+        "duration": "44 mins"
       },
       "notes": {
-        "title": "Class 9 Ch 2 — Is Matter Around Us Pure? Notes",
-        "pdfFile": "class-9-ch2-is-matter-around-us-pure.pdf",
-        "pdfUrl": "/api/notes/class-9-ch2-is-matter-around-us-pure.pdf",
+        "title": "Class 9 Ch 2 — Chemistry Journey Inside Atom Notes",
+        "pdfFile": "class-9-ch2-chemistry-journey-inside-atom.pdf",
+        "pdfUrl": "/api/notes/class-9-ch2-chemistry-journey-inside-atom.pdf",
         "pages": 4
       },
       "quiz": [
-        {
-          "question": "Which phenomenon is shown by colloids when a beam of light passes through them?",
-          "options": [
-            "Brownian motion",
-            "Tyndall effect",
-            "Electrolysis",
-            "Sublimation"
-          ],
-          "correctIndex": 1,
-          "explanation": "Colloidal particles are large enough to scatter a beam of visible light, known as the Tyndall effect."
-        },
-        {
-          "question": "A solution contains 40 g of common salt in 320 g of water. What is its concentration (mass %)?",
-          "options": [
-            "11.1%",
-            "12.5%",
-            "8.0%",
-            "14.2%"
-          ],
-          "correctIndex": 0,
-          "explanation": "Total mass of solution = 40 + 320 = 360 g. Mass % = (40 / 360) × 100 = 11.1%."
-        },
-        {
-          "question": "Which of the following is a pure compound?",
-          "options": [
-            "Air",
-            "Milk",
-            "Distilled water",
-            "Brass"
-          ],
-          "correctIndex": 2,
-          "explanation": "Distilled water (H2O) has fixed composition by mass, whereas air, milk, and brass are mixtures."
-        }
+
       ]
     },
     {
       "id": "c9-ch3",
       "classId": "9",
       "chapterNumber": 3,
-      "title": "Atoms and Molecules",
+      "title": "Atomic Foundation of Matter",
       "branch": "Physical",
-      "summary": "Understand laws of chemical combination, Dalton's atomic theory, chemical formulae using valency, atomic & molecular masses, and the mole concept.",
+      "summary": "Master the laws of chemical combination, Dalton atomic theory, atoms, molecules, ions, writing chemical formulae, molecular mass, and mole basics.",
       "topics": [
-        "Laws of conservation of mass & constant proportions",
-        "Dalton's atomic theory & IUPAC symbols",
-        "Writing chemical formulae using criss-cross valency",
-        "Molecular mass & formula unit mass"
+        "Laws of conservation of mass and constant proportions",
+        "Dalton atomic theory and chemical symbols",
+        "Ions, valency and writing chemical formulae",
+        "Atomic mass, molecular mass and mole concept"
       ],
       "formulas": [
-        "1 u = 1/12th mass of one Carbon-12 atom",
-        "Avogadro Constant (N_A) = 6.022 × 10^23 mol^-1",
-        "Moles (n) = Given mass (m) / Molar mass (M)"
+        "Moles (n) = Given mass (m) / Molar mass (M)",
+        "Avogadro Number (N_A) = 6.022 x 10^23"
       ],
       "video": {
-        "title": "Atoms and Molecules — Valency & Formulae",
-        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Atoms+and+Molecules",
-        "duration": "46 mins"
+        "title": "Class 9 Ch 3 — Atomic Foundation of Matter",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Atomic+Foundation+of+Matter+Atoms+and+Molecules",
+        "duration": "45 mins"
       },
       "notes": {
-        "title": "Class 9 Ch 3 — Atoms and Molecules Notes",
-        "pdfFile": "class-9-ch3-atoms-and-molecules.pdf",
-        "pdfUrl": "/api/notes/class-9-ch3-atoms-and-molecules.pdf",
-        "pages": 5
+        "title": "Class 9 Ch 3 — Atomic Foundation of Matter Notes",
+        "pdfFile": "class-9-ch3-atomic-foundation-of-matter.pdf",
+        "pdfUrl": "/api/notes/class-9-ch3-atomic-foundation-of-matter.pdf",
+        "pages": 4
       },
       "quiz": [
-        {
-          "question": "What is the chemical formula of Aluminium Sulphate?",
-          "options": [
-            "AlSO4",
-            "Al2SO4",
-            "Al2(SO4)3",
-            "Al3(SO4)2"
-          ],
-          "correctIndex": 2,
-          "explanation": "Al has valency +3 and SO4^2- has valency -2. Criss-crossing gives Al2(SO4)3."
-        },
-        {
-          "question": "In water (H2O), the ratio of mass of Hydrogen to Oxygen is always:",
-          "options": [
-            "2:1",
-            "1:8",
-            "1:16",
-            "1:2"
-          ],
-          "correctIndex": 1,
-          "explanation": "Mass of H2 : O = 2 : 16 = 1 : 8 (Law of Constant Proportions)."
-        },
-        {
-          "question": "What is the molecular mass of HNO3 (H=1, N=14, O=16)?",
-          "options": [
-            "47 u",
-            "52 u",
-            "63 u",
-            "70 u"
-          ],
-          "correctIndex": 2,
-          "explanation": "1 + 14 + (3 × 16) = 63 u."
-        }
-      ]
-    },
-    {
-      "id": "c9-ch4",
-      "classId": "9",
-      "chapterNumber": 4,
-      "title": "Structure of the Atom",
-      "branch": "Inorganic",
-      "summary": "Discover electrons, protons, and neutrons, Thomson, Rutherford, and Bohr models, electronic configuration, valency, isotopes, and isobars.",
-      "topics": [
-        "Subatomic particles (e-, p+, n0)",
-        "Thomson, Rutherford & Bohr atomic models",
-        "Bohr-Bury distribution of electrons in shells (2n^2)",
-        "Valency, atomic number, mass number, isotopes & isobars"
-      ],
-      "formulas": [
-        "Max electrons in shell n = 2n^2 (K=2, L=8, M=18, N=32)",
-        "Mass Number (A) = Protons (Z) + Neutrons (N)",
-        "Isotopes: same Z, different A | Isobars: same A, different Z"
-      ],
-      "video": {
-        "title": "Structure of the Atom — Bohr Model & Isotopes",
-        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+9+Chemistry+Structure+of+the+Atom",
-        "duration": "44 mins"
-      },
-      "notes": {
-        "title": "Class 9 Ch 4 — Structure of the Atom Notes",
-        "pdfFile": "class-9-ch4-structure-of-the-atom.pdf",
-        "pdfUrl": "/api/notes/class-9-ch4-structure-of-the-atom.pdf",
-        "pages": 5
-      },
-      "quiz": [
-        {
-          "question": "Who discovered the neutron in 1932?",
-          "options": [
-            "J.J. Thomson",
-            "E. Rutherford",
-            "James Chadwick",
-            "Niels Bohr"
-          ],
-          "correctIndex": 2,
-          "explanation": "James Chadwick discovered the electrically neutral particle called the neutron."
-        },
-        {
-          "question": "What is the electronic configuration of Chlorine (Z = 17)?",
-          "options": [
-            "2, 8, 7",
-            "2, 7, 8",
-            "2, 8, 8",
-            "2, 6, 9"
-          ],
-          "correctIndex": 0,
-          "explanation": "K shell holds 2, L shell holds 8, and remaining 7 electrons go into M shell: 2, 8, 7."
-        },
-        {
-          "question": "Which pair represents isobars?",
-          "options": [
-            "1H1 and 1H2",
-            "6C12 and 6C14",
-            "18Ar40 and 20Ca40",
-            "17Cl35 and 17Cl37"
-          ],
-          "correctIndex": 2,
-          "explanation": "Argon-40 and Calcium-40 have different atomic numbers (18, 20) but the same mass number (40)."
-        }
+
       ]
     },
     {
