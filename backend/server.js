@@ -53,7 +53,10 @@ app.get("/api/classes", (_req, res) => {
     const chapterCount = data.chapters.filter(
       (ch) => ch.classId === cls.id
     ).length;
-    return { ...cls, chapterCount };
+    const practicalCount = (data.practicals || []).filter(
+      (pr) => pr.classId === cls.id
+    ).length;
+    return { ...cls, chapterCount, practicalCount };
   });
   res.json({ classes: classesWithCounts });
 });
@@ -89,9 +92,14 @@ app.get("/api/classes/:classId/chapters", (req, res) => {
     );
   }
 
+  const practicals = (data.practicals || []).filter(
+    (pr) => pr.classId === classId
+  );
+
   res.json({
     classInfo,
     chapters,
+    practicals,
   });
 });
 

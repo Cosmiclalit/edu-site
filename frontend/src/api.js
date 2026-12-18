@@ -43,6 +43,9 @@ export async function fetchClasses() {
       ...cls,
       chapterCount: fallbackData.chapters.filter((ch) => ch.classId === cls.id)
         .length,
+      practicalCount: (fallbackData.practicals || []).filter(
+        (pr) => pr.classId === cls.id
+      ).length,
     }));
     return { classes: classesWithCounts, offlineFallback: true };
   }
@@ -78,7 +81,10 @@ export async function fetchClassChapters(classId, { q = "", branch = "All" } = {
           ch.topics.some((t) => t.toLowerCase().includes(term))
       );
     }
-    return { classInfo, chapters, offlineFallback: true };
+    const practicals = (fallbackData.practicals || []).filter(
+      (pr) => pr.classId === classId
+    );
+    return { classInfo, chapters, practicals, offlineFallback: true };
   }
 }
 

@@ -1,88 +1,106 @@
-import { ArrowRight, CheckCircle2, Layers } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import ClassIllustration from "./ClassIllustration";
 
 /**
- * Displays the 4 sections: Class 9, Class 10, Class 11, and Class 12
- * styled as interactive Periodic Element cards.
+ * PW-style 2x2 category boxes for Class 9 (Purple), Class 10 (Green),
+ * Class 11 (Blue), and Class 12 (Red) with subtle 3D flip on hover.
  */
 export default function ClassGrid({
   classes,
-  chaptersByClass,
-  completedIds,
+  selectedClassId,
   onSelectClass,
 }) {
   return (
-    <section className="page-section">
-      <div className="section-header">
-        <div className="section-eyebrow">
-          <Layers size={15} />
-          <span>Select Your Class</span>
-        </div>
-        <h2 className="section-title">Choose a Class to Begin Learning</h2>
-        <p className="section-subtitle">
-          Every class contains complete NCERT chapters with YouTube video
-          lectures, downloadable PDF notes, key formulas, and practice quizzes.
-        </p>
-      </div>
-
-      <div className="classes-grid">
+    <section className="classes-section" aria-label="Chemistry Classes">
+      <div className="pw-grid">
         {classes.map((cls) => {
-          const classChapters = chaptersByClass[cls.id] || [];
-          const doneCount = classChapters.filter((ch) =>
-            completedIds.includes(ch.id)
-          ).length;
-          const totalCount = cls.chapterCount || classChapters.length;
-          const progressPct =
-            totalCount > 0 ? Math.round((doneCount / totalCount) * 100) : 0;
+          const isActive = selectedClassId === cls.id;
+          const hasPractical = cls.id === "11" || cls.id === "12";
 
           return (
-            <button
+            <div
               key={cls.id}
-              type="button"
-              className="class-element-card glass-panel"
-              style={{ "--card-accent": cls.accent }}
-              onClick={() => onSelectClass(cls.id)}
+              className={`pw-card theme-${cls.colorName || "purple"} ${
+                isActive ? "pw-card-active" : ""
+              }`}
+              style={{
+                "--card-accent": cls.accent,
+                "--card-pastel": cls.pastel,
+              }}
+              onClick={() => onSelectClass(cls.id, "courses")}
+              role="button"
+              tabIndex={0}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  onSelectClass(cls.id, "courses");
+                }
+              }}
             >
-              <div className="element-top-row">
-                <span className="atomic-num">{cls.atomicNumber}</span>
-                <span className="element-tag">{cls.elementName}</span>
-              </div>
+              <div className="pw-card-left">
+                <h2 className="pw-card-title">{cls.name}</h2>
 
-              <div className="element-symbol-row">
-                <div className="element-symbol-box">{cls.roman}</div>
-                <div className="element-title-wrap">
-                  <h3 className="class-card-title">{cls.name}</h3>
-                  <p className="class-card-tagline">{cls.tagline}</p>
-                </div>
-              </div>
+                <div className="pw-pills-wrap">
+                  <button
+                    type="button"
+                    className="pw-pill"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelectClass(cls.id, "courses");
+                    }}
+                  >
+                    View Courses
+                  </button>
+                  <button
+                    type="button"
+                    className="pw-pill"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelectClass(cls.id, "courses");
+                    }}
+                  >
+                    YouTube Video
+                  </button>
+                  <button
+                    type="button"
+                    className="pw-pill"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelectClass(cls.id, "courses");
+                    }}
+                  >
+                    Notes
+                  </button>
 
-              <p className="class-card-desc">{cls.description}</p>
-
-              <div className="class-card-footer">
-                <div className="progress-meta">
-                  <span className="chapter-count-pill">
-                    {totalCount} Chapters
-                  </span>
-                  {doneCount > 0 && (
-                    <span className="done-pill">
-                      <CheckCircle2 size={14} />
-                      {doneCount}/{totalCount} Done
-                    </span>
+                  {hasPractical && (
+                    <button
+                      type="button"
+                      className="pw-pill pw-pill-practical"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        onSelectClass(cls.id, "practical");
+                      }}
+                    >
+                      Practical (1–10)
+                    </button>
                   )}
                 </div>
 
-                <span className="enter-class-cta">
-                  <span>Open Chapters</span>
-                  <ArrowRight size={16} />
-                </span>
+                <div className="pw-card-cta">
+                  <span>View Courses</span>
+                  <span className="pw-arrow-circle">
+                    <ArrowRight size={16} />
+                  </span>
+                </div>
               </div>
 
-              <div className="class-progress-track" aria-hidden="true">
-                <div
-                  className="class-progress-fill"
-                  style={{ width: `${progressPct}%` }}
-                />
+              <div className="pw-card-right" aria-hidden="true">
+                <div className="pw-pastel-arc" />
+                <div className="pw-illustration-wrap">
+                  <ClassIllustration classId={cls.id} />
+                </div>
               </div>
-            </button>
+            </div>
           );
         })}
       </div>

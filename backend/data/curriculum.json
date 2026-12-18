@@ -9,7 +9,10 @@
       "elementName": "Foundation",
       "tagline": "Matter, Atoms & Molecular Basics",
       "description": "Build rock-solid fundamentals in physical states of matter, mixtures, laws of chemical combination, and atomic structure.",
-      "accent": "#0284c7"
+      "accent": "#7c3aed",
+      "pastel": "#f3e8ff",
+      "colorName": "purple",
+      "hasPractical": false
     },
     {
       "id": "10",
@@ -20,7 +23,10 @@
       "elementName": "Board Prep",
       "tagline": "Reactions, Acids, Metals & Carbon",
       "description": "Master balanced chemical equations, pH scale, reactivity series, metallurgy, and the versatile bonding of carbon compounds.",
-      "accent": "#0f766e"
+      "accent": "#16a34a",
+      "pastel": "#dcfce7",
+      "colorName": "green",
+      "hasPractical": false
     },
     {
       "id": "11",
@@ -31,7 +37,10 @@
       "elementName": "Core",
       "tagline": "Quantum Atom, Thermodynamics & Hydrocarbons",
       "description": "Transition to senior-secondary chemistry with mole concept, orbitals, VSEPR bonding, enthalpy, equilibrium, and GOC.",
-      "accent": "#4338ca"
+      "accent": "#2563eb",
+      "pastel": "#dbeafe",
+      "colorName": "blue",
+      "hasPractical": true
     },
     {
       "id": "12",
@@ -42,7 +51,10 @@
       "elementName": "Mastery",
       "tagline": "Solutions, Electrochemistry & Organic Synthesis",
       "description": "Ace Board & competitive exams with colligative properties, Nernst equation, kinetics, coordination chemistry, and organic mechanisms.",
-      "accent": "#b45309"
+      "accent": "#dc2626",
+      "pastel": "#fee2e2",
+      "colorName": "red",
+      "hasPractical": true
     }
   ],
   "chapters": [
@@ -78,13 +90,23 @@
       "quiz": [
         {
           "question": "Which process converts a solid directly into gas without passing through the liquid state?",
-          "options": ["Condensation", "Sublimation", "Vaporisation", "Fusion"],
+          "options": [
+            "Condensation",
+            "Sublimation",
+            "Vaporisation",
+            "Fusion"
+          ],
           "correctIndex": 1,
           "explanation": "Sublimation is the direct transition from solid to gas (e.g., camphor, naphthalene, dry ice)."
         },
         {
           "question": "Convert 25°C to the Kelvin scale:",
-          "options": ["248 K", "273 K", "298 K", "310 K"],
+          "options": [
+            "248 K",
+            "273 K",
+            "298 K",
+            "310 K"
+          ],
           "correctIndex": 2,
           "explanation": "T(K) = 25 + 273 = 298 K."
         },
@@ -133,19 +155,34 @@
       "quiz": [
         {
           "question": "Which phenomenon is shown by colloids when a beam of light passes through them?",
-          "options": ["Brownian motion", "Tyndall effect", "Electrolysis", "Sublimation"],
+          "options": [
+            "Brownian motion",
+            "Tyndall effect",
+            "Electrolysis",
+            "Sublimation"
+          ],
           "correctIndex": 1,
           "explanation": "Colloidal particles are large enough to scatter a beam of visible light, known as the Tyndall effect."
         },
         {
           "question": "A solution contains 40 g of common salt in 320 g of water. What is its concentration (mass %)?",
-          "options": ["11.1%", "12.5%", "8.0%", "14.2%"],
+          "options": [
+            "11.1%",
+            "12.5%",
+            "8.0%",
+            "14.2%"
+          ],
           "correctIndex": 0,
           "explanation": "Total mass of solution = 40 + 320 = 360 g. Mass % = (40 / 360) × 100 = 11.1%."
         },
         {
           "question": "Which of the following is a pure compound?",
-          "options": ["Air", "Milk", "Distilled water", "Brass"],
+          "options": [
+            "Air",
+            "Milk",
+            "Distilled water",
+            "Brass"
+          ],
           "correctIndex": 2,
           "explanation": "Distilled water (H2O) has fixed composition by mass, whereas air, milk, and brass are mixtures."
         }
@@ -183,19 +220,34 @@
       "quiz": [
         {
           "question": "What is the chemical formula of Aluminium Sulphate?",
-          "options": ["AlSO4", "Al2SO4", "Al2(SO4)3", "Al3(SO4)2"],
+          "options": [
+            "AlSO4",
+            "Al2SO4",
+            "Al2(SO4)3",
+            "Al3(SO4)2"
+          ],
           "correctIndex": 2,
           "explanation": "Al has valency +3 and SO4^2- has valency -2. Criss-crossing gives Al2(SO4)3."
         },
         {
           "question": "In water (H2O), the ratio of mass of Hydrogen to Oxygen is always:",
-          "options": ["2:1", "1:8", "1:16", "1:2"],
+          "options": [
+            "2:1",
+            "1:8",
+            "1:16",
+            "1:2"
+          ],
           "correctIndex": 1,
           "explanation": "Mass of H2 : O = 2 : 16 = 1 : 8 (Law of Constant Proportions)."
         },
         {
           "question": "What is the molecular mass of HNO3 (H=1, N=14, O=16)?",
-          "options": ["47 u", "52 u", "63 u", "70 u"],
+          "options": [
+            "47 u",
+            "52 u",
+            "63 u",
+            "70 u"
+          ],
           "correctIndex": 2,
           "explanation": "1 + 14 + (3 × 16) = 63 u."
         }
@@ -233,19 +285,34 @@
       "quiz": [
         {
           "question": "Who discovered the neutron in 1932?",
-          "options": ["J.J. Thomson", "E. Rutherford", "James Chadwick", "Niels Bohr"],
+          "options": [
+            "J.J. Thomson",
+            "E. Rutherford",
+            "James Chadwick",
+            "Niels Bohr"
+          ],
           "correctIndex": 2,
           "explanation": "James Chadwick discovered the electrically neutral particle called the neutron."
         },
         {
           "question": "What is the electronic configuration of Chlorine (Z = 17)?",
-          "options": ["2, 8, 7", "2, 7, 8", "2, 8, 8", "2, 6, 9"],
+          "options": [
+            "2, 8, 7",
+            "2, 7, 8",
+            "2, 8, 8",
+            "2, 6, 9"
+          ],
           "correctIndex": 0,
           "explanation": "K shell holds 2, L shell holds 8, and remaining 7 electrons go into M shell: 2, 8, 7."
         },
         {
           "question": "Which pair represents isobars?",
-          "options": ["1H1 and 1H2", "6C12 and 6C14", "18Ar40 and 20Ca40", "17Cl35 and 17Cl37"],
+          "options": [
+            "1H1 and 1H2",
+            "6C12 and 6C14",
+            "18Ar40 and 20Ca40",
+            "17Cl35 and 17Cl37"
+          ],
           "correctIndex": 2,
           "explanation": "Argon-40 and Calcium-40 have different atomic numbers (18, 20) but the same mass number (40)."
         }
@@ -283,7 +350,12 @@
       "quiz": [
         {
           "question": "In the reaction ZnO + C → Zn + CO, which substance is oxidised?",
-          "options": ["ZnO", "C", "Zn", "None"],
+          "options": [
+            "ZnO",
+            "C",
+            "Zn",
+            "None"
+          ],
           "correctIndex": 1,
           "explanation": "Carbon (C) gains oxygen to become CO, so Carbon is oxidised while ZnO is reduced."
         },
@@ -343,19 +415,34 @@
       "quiz": [
         {
           "question": "What is the chemical formula of Plaster of Paris?",
-          "options": ["CaSO4·2H2O", "CaSO4·½H2O", "CaOCl2", "Na2CO3·10H2O"],
+          "options": [
+            "CaSO4·2H2O",
+            "CaSO4·½H2O",
+            "CaOCl2",
+            "Na2CO3·10H2O"
+          ],
           "correctIndex": 1,
           "explanation": "Plaster of Paris is calcium sulphate hemihydrate: CaSO4·½H2O."
         },
         {
           "question": "Tooth decay starts when the pH of the mouth falls below:",
-          "options": ["7.0", "6.5", "5.5", "8.2"],
+          "options": [
+            "7.0",
+            "6.5",
+            "5.5",
+            "8.2"
+          ],
           "correctIndex": 2,
           "explanation": "Bacteria produce acids that lower mouth pH below 5.5, corroding calcium hydroxyapatite enamel."
         },
         {
           "question": "Which gas is evolved when Dilute HCl reacts with Zinc granules?",
-          "options": ["Oxygen", "Chlorine", "Hydrogen", "Carbon dioxide"],
+          "options": [
+            "Oxygen",
+            "Chlorine",
+            "Hydrogen",
+            "Carbon dioxide"
+          ],
           "correctIndex": 2,
           "explanation": "Zn + 2HCl → ZnCl2 + H2↑ (burns with a pop sound)."
         }
@@ -393,19 +480,34 @@
       "quiz": [
         {
           "question": "Which metal is liquid at room temperature?",
-          "options": ["Sodium", "Mercury", "Gallium", "Zinc"],
+          "options": [
+            "Sodium",
+            "Mercury",
+            "Gallium",
+            "Zinc"
+          ],
           "correctIndex": 1,
           "explanation": "Mercury (Hg) is the only metal that is liquid at standard room temperature."
         },
         {
           "question": "Which pair of oxides are amphoteric in nature?",
-          "options": ["Na2O & K2O", "CO2 & SO2", "Al2O3 & ZnO", "CaO & MgO"],
+          "options": [
+            "Na2O & K2O",
+            "CO2 & SO2",
+            "Al2O3 & ZnO",
+            "CaO & MgO"
+          ],
           "correctIndex": 2,
           "explanation": "Aluminium oxide (Al2O3) and Zinc oxide (ZnO) react with both acids and bases."
         },
         {
           "question": "Heating carbonate ores strongly in limited air is called:",
-          "options": ["Roasting", "Calcination", "Smelting", "Galvanisation"],
+          "options": [
+            "Roasting",
+            "Calcination",
+            "Smelting",
+            "Galvanisation"
+          ],
           "correctIndex": 1,
           "explanation": "Calcination converts carbonate ores into metal oxides by heating in limited air."
         }
@@ -443,19 +545,34 @@
       "quiz": [
         {
           "question": "How many covalent bonds are present in a molecule of ethane (C2H6)?",
-          "options": ["6", "7", "8", "5"],
+          "options": [
+            "6",
+            "7",
+            "8",
+            "5"
+          ],
           "correctIndex": 1,
           "explanation": "Ethane has 1 C–C single bond and 6 C–H single bonds, making 7 covalent bonds total."
         },
         {
           "question": "Successive members of a homologous series differ by which unit?",
-          "options": ["–CH3", "–CH2–", "–C2H5", "–OH"],
+          "options": [
+            "–CH3",
+            "–CH2–",
+            "–C2H5",
+            "–OH"
+          ],
           "correctIndex": 1,
           "explanation": "Consecutive homologues differ by a –CH2– group (14 u molecular mass)."
         },
         {
           "question": "Which reagent oxidises ethanol to ethanoic acid?",
-          "options": ["Alkaline KMnO4", "Conc. H2SO4", "Nickel + H2", "NaOH"],
+          "options": [
+            "Alkaline KMnO4",
+            "Conc. H2SO4",
+            "Nickel + H2",
+            "NaOH"
+          ],
           "correctIndex": 0,
           "explanation": "Alkaline KMnO4 (or acidified K2Cr2O7) acts as a strong oxidising agent."
         }
@@ -493,19 +610,34 @@
       "quiz": [
         {
           "question": "Which concentration term is independent of temperature?",
-          "options": ["Molarity", "Normality", "Molality", "Mass/volume %"],
+          "options": [
+            "Molarity",
+            "Normality",
+            "Molality",
+            "Mass/volume %"
+          ],
           "correctIndex": 2,
           "explanation": "Molality depends only on masses (moles/kg solvent), which do not change with temperature."
         },
         {
           "question": "How many moles are present in 49 g of H2SO4 (Molar mass = 98 g/mol)?",
-          "options": ["0.25 mol", "0.5 mol", "1.0 mol", "2.0 mol"],
+          "options": [
+            "0.25 mol",
+            "0.5 mol",
+            "1.0 mol",
+            "2.0 mol"
+          ],
           "correctIndex": 1,
           "explanation": "n = 49 / 98 = 0.5 mol."
         },
         {
           "question": "If empirical formula is CH2O and molar mass is 180 g/mol, the molecular formula is:",
-          "options": ["C2H4O2", "C3H6O3", "C6H12O6", "C4H8O4"],
+          "options": [
+            "C2H4O2",
+            "C3H6O3",
+            "C6H12O6",
+            "C4H8O4"
+          ],
           "correctIndex": 2,
           "explanation": "Empirical mass of CH2O = 30. n = 180 / 30 = 6, giving C6H12O6."
         }
@@ -543,19 +675,34 @@
       "quiz": [
         {
           "question": "How many orbitals exist in the n = 3 shell?",
-          "options": ["3", "6", "9", "18"],
+          "options": [
+            "3",
+            "6",
+            "9",
+            "18"
+          ],
           "correctIndex": 2,
           "explanation": "Total orbitals in shell n = n^2 = 3^2 = 9 (one 3s, three 3p, five 3d)."
         },
         {
           "question": "Which electronic configuration of Chromium (Z = 24) is correct?",
-          "options": ["[Ar] 3d4 4s2", "[Ar] 3d5 4s1", "[Ar] 3d6 4s0", "[Ar] 3d3 4s2"],
+          "options": [
+            "[Ar] 3d4 4s2",
+            "[Ar] 3d5 4s1",
+            "[Ar] 3d6 4s0",
+            "[Ar] 3d3 4s2"
+          ],
           "correctIndex": 1,
           "explanation": "Half-filled 3d5 subshell provides extra exchange energy and symmetry stability."
         },
         {
           "question": "Which quantum number determines the shape of an orbital?",
-          "options": ["Principal (n)", "Azimuthal (l)", "Magnetic (m_l)", "Spin (m_s)"],
+          "options": [
+            "Principal (n)",
+            "Azimuthal (l)",
+            "Magnetic (m_l)",
+            "Spin (m_s)"
+          ],
           "correctIndex": 1,
           "explanation": "Azimuthal quantum number l defines the subshell shape (l=0 spherical s, l=1 dumbbell p)."
         }
@@ -593,19 +740,34 @@
       "quiz": [
         {
           "question": "Which element has the most negative electron gain enthalpy in the periodic table?",
-          "options": ["Fluorine", "Chlorine", "Oxygen", "Nitrogen"],
+          "options": [
+            "Fluorine",
+            "Chlorine",
+            "Oxygen",
+            "Nitrogen"
+          ],
           "correctIndex": 1,
           "explanation": "Chlorine has a more negative electron gain enthalpy than Fluorine due to less inter-electronic repulsion in 3p vs compact 2p."
         },
         {
           "question": "Among N3-, O2-, F-, Na+, which has the largest ionic radius?",
-          "options": ["N3-", "O2-", "F-", "Na+"],
+          "options": [
+            "N3-",
+            "O2-",
+            "F-",
+            "Na+"
+          ],
           "correctIndex": 0,
           "explanation": "All are isoelectronic (10 e-); N3- has the fewest protons (Z=7), so weakest nuclear pull and largest radius."
         },
         {
           "question": "What is the IUPAC temporary symbol for atomic number 118?",
-          "options": ["Uuo", "Uup", "Uuh", "Uus"],
+          "options": [
+            "Uuo",
+            "Uup",
+            "Uuh",
+            "Uus"
+          ],
           "correctIndex": 0,
           "explanation": "1 = un, 1 = un, 8 = oct -> Ununoctium (Uuo), now named Oganesson (Og)."
         }
@@ -643,7 +805,12 @@
       "quiz": [
         {
           "question": "What is the hybridisation and shape of SF6?",
-          "options": ["sp3d, Trigonal bipyramidal", "sp3d2, Octahedral", "sp3, Tetrahedral", "dsp2, Square planar"],
+          "options": [
+            "sp3d, Trigonal bipyramidal",
+            "sp3d2, Octahedral",
+            "sp3, Tetrahedral",
+            "dsp2, Square planar"
+          ],
           "correctIndex": 1,
           "explanation": "SF6 has 6 bond pairs and 0 lone pairs -> sp3d2 hybridisation, Octahedral geometry."
         },
@@ -660,7 +827,12 @@
         },
         {
           "question": "Which molecule has zero dipole moment despite having polar bonds?",
-          "options": ["NH3", "H2O", "BF3", "SO2"],
+          "options": [
+            "NH3",
+            "H2O",
+            "BF3",
+            "SO2"
+          ],
           "correctIndex": 2,
           "explanation": "BF3 is symmetrical trigonal planar, so its three bond dipoles cancel out to zero."
         }
@@ -698,19 +870,34 @@
       "quiz": [
         {
           "question": "For a reaction to be spontaneous at all temperatures, what must be the signs of ΔH and ΔS?",
-          "options": ["ΔH > 0, ΔS < 0", "ΔH < 0, ΔS > 0", "ΔH < 0, ΔS < 0", "ΔH > 0, ΔS > 0"],
+          "options": [
+            "ΔH > 0, ΔS < 0",
+            "ΔH < 0, ΔS > 0",
+            "ΔH < 0, ΔS < 0",
+            "ΔH > 0, ΔS > 0"
+          ],
           "correctIndex": 1,
           "explanation": "When ΔH < 0 and ΔS > 0, ΔG = ΔH - TΔS is always negative at every temperature T > 0."
         },
         {
           "question": "Which of the following is an intensive property?",
-          "options": ["Mass", "Volume", "Enthalpy", "Temperature"],
+          "options": [
+            "Mass",
+            "Volume",
+            "Enthalpy",
+            "Temperature"
+          ],
           "correctIndex": 3,
           "explanation": "Temperature does not depend on the amount of matter in the system."
         },
         {
           "question": "For an isothermal reversible expansion of an ideal gas, ΔU equals:",
-          "options": ["nRT", "0", "q + w > 0", "-w"],
+          "options": [
+            "nRT",
+            "0",
+            "q + w > 0",
+            "-w"
+          ],
           "correctIndex": 1,
           "explanation": "Internal energy U of an ideal gas depends only on temperature; isothermal means ΔT = 0, hence ΔU = 0."
         }
@@ -748,19 +935,34 @@
       "quiz": [
         {
           "question": "In N2(g) + 3H2(g) ⇌ 2NH3(g), ΔH < 0. Increasing pressure shifts equilibrium towards:",
-          "options": ["Reactants (backward)", "Products (forward)", "No shift", "Depends on catalyst"],
+          "options": [
+            "Reactants (backward)",
+            "Products (forward)",
+            "No shift",
+            "Depends on catalyst"
+          ],
           "correctIndex": 1,
           "explanation": "Forward direction has fewer gas moles (4 moles -> 2 moles), so high pressure favours NH3 formation."
         },
         {
           "question": "What is the conjugate base of H2SO4?",
-          "options": ["SO4^2-", "HSO4^-", "H3SO4^+", "OH-"],
+          "options": [
+            "SO4^2-",
+            "HSO4^-",
+            "H3SO4^+",
+            "OH-"
+          ],
           "correctIndex": 1,
           "explanation": "Removing one H+ from H2SO4 yields its conjugate base HSO4^-."
         },
         {
           "question": "Precipitation occurs when ionic product (Qsp) compared to Ksp is:",
-          "options": ["Qsp < Ksp", "Qsp = Ksp", "Qsp > Ksp", "Qsp = 0"],
+          "options": [
+            "Qsp < Ksp",
+            "Qsp = Ksp",
+            "Qsp > Ksp",
+            "Qsp = 0"
+          ],
           "correctIndex": 2,
           "explanation": "A salt precipitates only when the ionic product exceeds the solubility product (Qsp > Ksp)."
         }
@@ -798,7 +1000,12 @@
       "quiz": [
         {
           "question": "What is the oxidation number of Mn in KMnO4?",
-          "options": ["+4", "+5", "+6", "+7"],
+          "options": [
+            "+4",
+            "+5",
+            "+6",
+            "+7"
+          ],
           "correctIndex": 3,
           "explanation": "+1 + x + 4(-2) = 0 => x = +7."
         },
@@ -815,7 +1022,12 @@
         },
         {
           "question": "In H2O2, the oxidation state of oxygen is:",
-          "options": ["-2", "-1", "0", "+1"],
+          "options": [
+            "-2",
+            "-1",
+            "0",
+            "+1"
+          ],
           "correctIndex": 1,
           "explanation": "Peroxides have an O–O linkage giving oxygen an oxidation state of -1."
         }
@@ -853,19 +1065,34 @@
       "quiz": [
         {
           "question": "Which carbocation is the most stable?",
-          "options": ["CH3+", "CH3CH2+", "(CH3)2CH+", "(CH3)3C+"],
+          "options": [
+            "CH3+",
+            "CH3CH2+",
+            "(CH3)2CH+",
+            "(CH3)3C+"
+          ],
           "correctIndex": 3,
           "explanation": "(CH3)3C+ (tert-butyl carbocation) has 9 α-hydrogens for hyperconjugation and three +I methyl groups."
         },
         {
           "question": "Lassaigne's extract is prepared using which metal to detect N, S, and halogens?",
-          "options": ["Potassium", "Sodium", "Magnesium", "Copper"],
+          "options": [
+            "Potassium",
+            "Sodium",
+            "Magnesium",
+            "Copper"
+          ],
           "correctIndex": 1,
           "explanation": "Sodium fusion converts covalent N, S, X into water-soluble ionic NaCN, Na2S, and NaX."
         },
         {
           "question": "Which effect explains the stability of allylic and benzylic carbocations?",
-          "options": ["Inductive effect", "Resonance (Mesomeric) effect", "Electromeric effect", "Steric hindrance"],
+          "options": [
+            "Inductive effect",
+            "Resonance (Mesomeric) effect",
+            "Electromeric effect",
+            "Steric hindrance"
+          ],
           "correctIndex": 1,
           "explanation": "Delocalisation of positive charge through π-conjugation (resonance) strongly stabilises them."
         }
@@ -903,19 +1130,34 @@
       "quiz": [
         {
           "question": "Peroxide effect (anti-Markovnikov addition) is observed ONLY with:",
-          "options": ["HCl", "HBr", "HI", "HF"],
+          "options": [
+            "HCl",
+            "HBr",
+            "HI",
+            "HF"
+          ],
           "correctIndex": 1,
           "explanation": "Only HBr has both propagation steps exothermic in the free-radical peroxide mechanism."
         },
         {
           "question": "Ozonolysis of ethene (CH2=CH2) followed by Zn/H2O yields:",
-          "options": ["Ethanal", "Methanal (Formaldehyde)", "Propanone", "Ethanol"],
+          "options": [
+            "Ethanal",
+            "Methanal (Formaldehyde)",
+            "Propanone",
+            "Ethanol"
+          ],
           "correctIndex": 1,
           "explanation": "Cleaving CH2=CH2 produces two molecules of HCHO (methanal)."
         },
         {
           "question": "How many π electrons are present in Benzene (C6H6)?",
-          "options": ["4", "6", "8", "10"],
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
           "correctIndex": 1,
           "explanation": "Benzene has 3 conjugated double bonds = 6π electrons (Huckel n = 1)."
         }
@@ -953,19 +1195,34 @@
       "quiz": [
         {
           "question": "What is the ideal van't Hoff factor (i) for 100% dissociated Al2(SO4)3?",
-          "options": ["2", "3", "4", "5"],
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
           "correctIndex": 3,
           "explanation": "Al2(SO4)3 dissociates into 2 Al3+ + 3 SO4^2- = 5 ions, so i = 5."
         },
         {
           "question": "Which colligative property is best suited for determining molar mass of proteins/polymers?",
-          "options": ["Elevation in boiling point", "Depression in freezing point", "Osmotic pressure", "Relative lowering of vapour pressure"],
+          "options": [
+            "Elevation in boiling point",
+            "Depression in freezing point",
+            "Osmotic pressure",
+            "Relative lowering of vapour pressure"
+          ],
           "correctIndex": 2,
           "explanation": "Osmotic pressure has measurable magnitude even for dilute solutions at room temperature."
         },
         {
           "question": "A mixture of ethanol and water shows which type of deviation from Raoult's law?",
-          "options": ["Ideal behaviour", "Positive deviation", "Negative deviation", "Zero deviation"],
+          "options": [
+            "Ideal behaviour",
+            "Positive deviation",
+            "Negative deviation",
+            "Zero deviation"
+          ],
           "correctIndex": 1,
           "explanation": "Ethanol-water H-bonds are weaker than pure ethanol/water interactions, causing higher vapour pressure (positive deviation)."
         }
@@ -1003,19 +1260,34 @@
       "quiz": [
         {
           "question": "How many Faradays are required to reduce 1 mole of MnO4^- to Mn^2+?",
-          "options": ["1 F", "3 F", "5 F", "7 F"],
+          "options": [
+            "1 F",
+            "3 F",
+            "5 F",
+            "7 F"
+          ],
           "correctIndex": 2,
           "explanation": "Mn changes from +7 in MnO4^- to +2 in Mn^2+, requiring 5 electrons = 5 Faradays."
         },
         {
           "question": "On dilution, molar conductivity (Λm) of both strong and weak electrolytes:",
-          "options": ["Decreases", "Increases", "Remains constant", "Becomes zero"],
+          "options": [
+            "Decreases",
+            "Increases",
+            "Remains constant",
+            "Becomes zero"
+          ],
           "correctIndex": 1,
           "explanation": "Λm increases on dilution due to reduced inter-ionic attraction (strong) and increased degree of dissociation α (weak)."
         },
         {
           "question": "In a galvanic cell, oxidation always takes place at the:",
-          "options": ["Cathode", "Anode", "Salt bridge", "Electrolyte"],
+          "options": [
+            "Cathode",
+            "Anode",
+            "Salt bridge",
+            "Electrolyte"
+          ],
           "correctIndex": 1,
           "explanation": "LOAN rule: Left Oxidation Anode Negative (in a galvanic cell)."
         }
@@ -1053,7 +1325,12 @@
       "quiz": [
         {
           "question": "What is the unit of rate constant k for a first-order reaction?",
-          "options": ["mol L^-1 s^-1", "s^-1", "L mol^-1 s^-1", "L^2 mol^-2 s^-1"],
+          "options": [
+            "mol L^-1 s^-1",
+            "s^-1",
+            "L mol^-1 s^-1",
+            "L^2 mol^-2 s^-1"
+          ],
           "correctIndex": 1,
           "explanation": "General unit of k is (mol L^-1)^(1-n) s^-1. For n = 1, unit is s^-1."
         },
@@ -1113,19 +1390,34 @@
       "quiz": [
         {
           "question": "Which 3d element is NOT regarded as a transition element due to completely filled d10 in ground and common +2 state?",
-          "options": ["Copper (Cu)", "Zinc (Zn)", "Iron (Fe)", "Nickel (Ni)"],
+          "options": [
+            "Copper (Cu)",
+            "Zinc (Zn)",
+            "Iron (Fe)",
+            "Nickel (Ni)"
+          ],
           "correctIndex": 1,
           "explanation": "Zn (3d10 4s2) and Zn2+ (3d10) have completely filled d-orbitals."
         },
         {
           "question": "Calculate the spin-only magnetic moment of Fe^2+ (Z = 26):",
-          "options": ["2.83 BM", "3.87 BM", "4.90 BM", "5.92 BM"],
+          "options": [
+            "2.83 BM",
+            "3.87 BM",
+            "4.90 BM",
+            "5.92 BM"
+          ],
           "correctIndex": 2,
           "explanation": "Fe2+ is 3d6 with 4 unpaired electrons: √(4×6) = √24 ≈ 4.90 BM."
         },
         {
           "question": "Lanthanoid contraction is caused by poor shielding of nuclear charge by:",
-          "options": ["4d electrons", "4f electrons", "5p electrons", "6s electrons"],
+          "options": [
+            "4d electrons",
+            "4f electrons",
+            "5p electrons",
+            "6s electrons"
+          ],
           "correctIndex": 1,
           "explanation": "4f orbitals have diffused shapes and very poor shielding, causing steady decrease in atomic/ionic radii."
         }
@@ -1163,19 +1455,34 @@
       "quiz": [
         {
           "question": "What is the coordination number of Co in [Co(en)2Cl2]+?",
-          "options": ["3", "4", "6", "5"],
+          "options": [
+            "3",
+            "4",
+            "6",
+            "5"
+          ],
           "correctIndex": 2,
           "explanation": "Ethylenediamine (en) is bidentate (2×2 = 4) plus two Cl- ligands = 6."
         },
         {
           "question": "Which complex is diamagnetic and square planar?",
-          "options": ["[NiCl4]2-", "[Ni(CN)4]2-", "[FeF6]3-", "[CoF6]3-"],
+          "options": [
+            "[NiCl4]2-",
+            "[Ni(CN)4]2-",
+            "[FeF6]3-",
+            "[CoF6]3-"
+          ],
           "correctIndex": 1,
           "explanation": "CN- is a strong-field ligand causing pairing in Ni2+ (3d8) -> dsp2 hybridisation, square planar, diamagnetic."
         },
         {
           "question": "What type of isomerism is shown by [Co(NH3)5(NO2)]Cl2 and [Co(NH3)5(ONO)]Cl2?",
-          "options": ["Ionisation", "Linkage", "Hydrate", "Coordination"],
+          "options": [
+            "Ionisation",
+            "Linkage",
+            "Hydrate",
+            "Coordination"
+          ],
           "correctIndex": 1,
           "explanation": "NO2- is an ambidentate ligand coordinating through N (nitro) or O (nitrito)."
         }
@@ -1213,13 +1520,23 @@
       "quiz": [
         {
           "question": "Which alkyl halide undergoes SN2 reaction fastest?",
-          "options": ["(CH3)3C-Br", "(CH3)2CH-Br", "CH3CH2-Br", "CH3-Br"],
+          "options": [
+            "(CH3)3C-Br",
+            "(CH3)2CH-Br",
+            "CH3CH2-Br",
+            "CH3-Br"
+          ],
           "correctIndex": 3,
           "explanation": "SN2 prefers least steric hindrance, so CH3-Br reacts fastest."
         },
         {
           "question": "Swarts reaction is used to prepare:",
-          "options": ["Alkyl iodides", "Alkyl fluorides", "Aryl chlorides", "Grignard reagents"],
+          "options": [
+            "Alkyl iodides",
+            "Alkyl fluorides",
+            "Aryl chlorides",
+            "Grignard reagents"
+          ],
           "correctIndex": 1,
           "explanation": "Heating alkyl chloride/bromide with AgF, Hg2F2, CoF2, or SbF3 yields alkyl fluorides."
         },
@@ -1268,13 +1585,23 @@
       "quiz": [
         {
           "question": "Lucas reagent (conc. HCl + anhydrous ZnCl2) gives immediate turbidity with:",
-          "options": ["1° alcohol", "2° alcohol", "3° alcohol", "Phenol"],
+          "options": [
+            "1° alcohol",
+            "2° alcohol",
+            "3° alcohol",
+            "Phenol"
+          ],
           "correctIndex": 2,
           "explanation": "Tertiary alcohols form stable 3° carbocations instantly, producing immediate cloudiness."
         },
         {
           "question": "Which is the strongest acid among the following?",
-          "options": ["Ethanol", "Phenol", "p-Nitrophenol", "p-Cresol"],
+          "options": [
+            "Ethanol",
+            "Phenol",
+            "p-Nitrophenol",
+            "p-Cresol"
+          ],
           "correctIndex": 2,
           "explanation": "The –NO2 group (-R, -I) strongly stabilises the phenoxide ion, making p-nitrophenol most acidic."
         },
@@ -1323,19 +1650,34 @@
       "quiz": [
         {
           "question": "Which compound undergoes Cannizzaro reaction?",
-          "options": ["Acetaldehyde", "Acetone", "Benzaldehyde", "Propanal"],
+          "options": [
+            "Acetaldehyde",
+            "Acetone",
+            "Benzaldehyde",
+            "Propanal"
+          ],
           "correctIndex": 2,
           "explanation": "Benzaldehyde (C6H5CHO) has no α-hydrogen, so it undergoes Cannizzaro disproportionation in conc. alkali."
         },
         {
           "question": "Which test distinguishes between Ethanal (CH3CHO) and Propanone (CH3COCH3)?",
-          "options": ["2,4-DNP test", "Iodoform test", "Tollens' reagent test", "Sodium bicarbonate test"],
+          "options": [
+            "2,4-DNP test",
+            "Iodoform test",
+            "Tollens' reagent test",
+            "Sodium bicarbonate test"
+          ],
           "correctIndex": 2,
           "explanation": "Both give 2,4-DNP and iodoform, but only aldehydes (ethanal) give silver mirror with Tollens' reagent."
         },
         {
           "question": "Clemmensen reduction converts >C=O to >CH2 using:",
-          "options": ["NH2NH2 / KOH", "Zn-Hg / conc. HCl", "LiAlH4", "H2 / Pd-BaSO4"],
+          "options": [
+            "NH2NH2 / KOH",
+            "Zn-Hg / conc. HCl",
+            "LiAlH4",
+            "H2 / Pd-BaSO4"
+          ],
           "correctIndex": 1,
           "explanation": "Zn-Hg with conc. HCl is Clemmensen reduction; NH2NH2/KOH is Wolff-Kishner."
         }
@@ -1373,19 +1715,34 @@
       "quiz": [
         {
           "question": "Which reaction gives a primary amine with one carbon atom LESS than the starting amide?",
-          "options": ["Gabriel phthalimide", "Hoffmann bromamide degradation", "Carbylamine reaction", "Sandmeyer reaction"],
+          "options": [
+            "Gabriel phthalimide",
+            "Hoffmann bromamide degradation",
+            "Carbylamine reaction",
+            "Sandmeyer reaction"
+          ],
           "correctIndex": 1,
           "explanation": "Hoffmann bromamide removes the carbonyl carbon as carbonate, yielding R-NH2."
         },
         {
           "question": "Carbylamine test (CHCl3 + alc. KOH) is given ONLY by:",
-          "options": ["1° amines", "2° amines", "3° amines", "Quaternary ammonium salts"],
+          "options": [
+            "1° amines",
+            "2° amines",
+            "3° amines",
+            "Quaternary ammonium salts"
+          ],
           "correctIndex": 0,
           "explanation": "Only primary (aliphatic or aromatic) amines form foul-smelling isocyanides (R-NC)."
         },
         {
           "question": "In aqueous solution, which methylamine is the strongest base?",
-          "options": ["CH3NH2", "(CH3)2NH", "(CH3)3N", "NH3"],
+          "options": [
+            "CH3NH2",
+            "(CH3)2NH",
+            "(CH3)3N",
+            "NH3"
+          ],
           "correctIndex": 1,
           "explanation": "Combined +I, solvation, and steric effects give (CH3)2NH (2°) > CH3NH2 (1°) > (CH3)3N (3°) > NH3."
         }
@@ -1423,23 +1780,400 @@
       "quiz": [
         {
           "question": "Which disaccharide is a non-reducing sugar?",
-          "options": ["Maltose", "Lactose", "Sucrose", "Cellobiose"],
+          "options": [
+            "Maltose",
+            "Lactose",
+            "Sucrose",
+            "Cellobiose"
+          ],
           "correctIndex": 2,
           "explanation": "In sucrose, both reducing groups (C1 of α-D-glucose and C2 of β-D-fructose) are tied in the glycosidic bond."
         },
         {
           "question": "Which nitrogenous base is present in RNA but NOT in DNA?",
-          "options": ["Adenine", "Guanine", "Cytosine", "Uracil"],
+          "options": [
+            "Adenine",
+            "Guanine",
+            "Cytosine",
+            "Uracil"
+          ],
           "correctIndex": 3,
           "explanation": "RNA contains Uracil (U) in place of Thymine (T)."
         },
         {
           "question": "Deficiency of Vitamin C causes:",
-          "options": ["Rickets", "Scurvy", "Beri-beri", "Night blindness"],
+          "options": [
+            "Rickets",
+            "Scurvy",
+            "Beri-beri",
+            "Night blindness"
+          ],
           "correctIndex": 1,
           "explanation": "Vitamin C (ascorbic acid) deficiency leads to bleeding gums (Scurvy)."
         }
       ]
+    }
+  ],
+  "practicals": [
+    {
+      "id": "c11-p1",
+      "classId": "11",
+      "practicalNumber": 1,
+      "label": "Practical 1",
+      "title": "Basic Laboratory Techniques (Cutting & Bending Glass Tube)",
+      "video": {
+        "title": "Class 11 Practical 1 — Basic Laboratory Techniques (Cutting & Bending Glass Tube)",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+1+Basic+Laboratory+Techniques+Cutting+Bending+Glass+Tube+",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 1 Lab Manual Notes",
+        "pdfFile": "class-11-practical-1.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-1.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p2",
+      "classId": "11",
+      "practicalNumber": 2,
+      "label": "Practical 2",
+      "title": "Purification of Impure Sample of Copper Sulphate by Crystallisation",
+      "video": {
+        "title": "Class 11 Practical 2 — Purification of Impure Sample of Copper Sulphate by Crystallisation",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+2+Purification+of+Impure+Sample+of+Copper+Sulphate+by+Crystallisation",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 2 Lab Manual Notes",
+        "pdfFile": "class-11-practical-2.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-2.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p3",
+      "classId": "11",
+      "practicalNumber": 3,
+      "label": "Practical 3",
+      "title": "Determination of Melting Point of an Organic Compound",
+      "video": {
+        "title": "Class 11 Practical 3 — Determination of Melting Point of an Organic Compound",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+3+Determination+of+Melting+Point+of+an+Organic+Compound",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 3 Lab Manual Notes",
+        "pdfFile": "class-11-practical-3.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-3.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p4",
+      "classId": "11",
+      "practicalNumber": 4,
+      "label": "Practical 4",
+      "title": "Determination of Boiling Point of an Organic Compound",
+      "video": {
+        "title": "Class 11 Practical 4 — Determination of Boiling Point of an Organic Compound",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+4+Determination+of+Boiling+Point+of+an+Organic+Compound",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 4 Lab Manual Notes",
+        "pdfFile": "class-11-practical-4.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-4.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p5",
+      "classId": "11",
+      "practicalNumber": 5,
+      "label": "Practical 5",
+      "title": "Determination of pH of Various Solutions Using pH Paper / Universal Indicator",
+      "video": {
+        "title": "Class 11 Practical 5 — Determination of pH of Various Solutions Using pH Paper / Universal Indicator",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+5+Determination+of+pH+of+Various+Solutions+Using+pH+Paper+Universal+Indicator",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 5 Lab Manual Notes",
+        "pdfFile": "class-11-practical-5.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-5.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p6",
+      "classId": "11",
+      "practicalNumber": 6,
+      "label": "Practical 6",
+      "title": "Study of Chemical Equilibrium Shift Between Ferric Ions and Thiocyanate Ions",
+      "video": {
+        "title": "Class 11 Practical 6 — Study of Chemical Equilibrium Shift Between Ferric Ions and Thiocyanate Ions",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+6+Study+of+Chemical+Equilibrium+Shift+Between+Ferric+Ions+and+Thiocyanate+Ions",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 6 Lab Manual Notes",
+        "pdfFile": "class-11-practical-6.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-6.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p7",
+      "classId": "11",
+      "practicalNumber": 7,
+      "label": "Practical 7",
+      "title": "Preparation of Standard Solution of Oxalic Acid (M/10)",
+      "video": {
+        "title": "Class 11 Practical 7 — Preparation of Standard Solution of Oxalic Acid (M/10)",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+7+Preparation+of+Standard+Solution+of+Oxalic+Acid+M+10+",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 7 Lab Manual Notes",
+        "pdfFile": "class-11-practical-7.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-7.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p8",
+      "classId": "11",
+      "practicalNumber": 8,
+      "label": "Practical 8",
+      "title": "Titration of Sodium Hydroxide Solution Against Standard Oxalic Acid Solution",
+      "video": {
+        "title": "Class 11 Practical 8 — Titration of Sodium Hydroxide Solution Against Standard Oxalic Acid Solution",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+8+Titration+of+Sodium+Hydroxide+Solution+Against+Standard+Oxalic+Acid+Solution",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 8 Lab Manual Notes",
+        "pdfFile": "class-11-practical-8.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-8.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p9",
+      "classId": "11",
+      "practicalNumber": 9,
+      "label": "Practical 9",
+      "title": "Titration of Hydrochloric Acid Solution Against Standard Sodium Carbonate Solution",
+      "video": {
+        "title": "Class 11 Practical 9 — Titration of Hydrochloric Acid Solution Against Standard Sodium Carbonate Solution",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+9+Titration+of+Hydrochloric+Acid+Solution+Against+Standard+Sodium+Carbonate+Solution",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 9 Lab Manual Notes",
+        "pdfFile": "class-11-practical-9.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-9.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c11-p10",
+      "classId": "11",
+      "practicalNumber": 10,
+      "label": "Practical 10",
+      "title": "Qualitative Salt Analysis: Detection of One Cation and One Anion",
+      "video": {
+        "title": "Class 11 Practical 10 — Qualitative Salt Analysis: Detection of One Cation and One Anion",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+11+Chemistry+Practical+10+Qualitative+Salt+Analysis+Detection+of+One+Cation+and+One+Anion",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 11 Practical 10 Lab Manual Notes",
+        "pdfFile": "class-11-practical-10.pdf",
+        "pdfUrl": "/api/notes/class-11-practical-10.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p1",
+      "classId": "12",
+      "practicalNumber": 1,
+      "label": "Practical 1",
+      "title": "Preparation of M/20 Standard Solution of Mohr's Salt (Ferrous Ammonium Sulphate)",
+      "video": {
+        "title": "Class 12 Practical 1 — Preparation of M/20 Standard Solution of Mohr's Salt (Ferrous Ammonium Sulphate)",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+1+Preparation+of+M+20+Standard+Solution+of+Mohr+s+Salt+Ferrous+Ammonium+Sulphate+",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 1 Lab Manual Notes",
+        "pdfFile": "class-12-practical-1.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-1.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p2",
+      "classId": "12",
+      "practicalNumber": 2,
+      "label": "Practical 2",
+      "title": "Volumetric Titration: KMnO4 Solution vs Standard Mohr's Salt Solution",
+      "video": {
+        "title": "Class 12 Practical 2 — Volumetric Titration: KMnO4 Solution vs Standard Mohr's Salt Solution",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+2+Volumetric+Titration+KMnO4+Solution+vs+Standard+Mohr+s+Salt+Solution",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 2 Lab Manual Notes",
+        "pdfFile": "class-12-practical-2.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-2.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p3",
+      "classId": "12",
+      "practicalNumber": 3,
+      "label": "Practical 3",
+      "title": "Volumetric Titration: KMnO4 Solution vs Standard Oxalic Acid Solution",
+      "video": {
+        "title": "Class 12 Practical 3 — Volumetric Titration: KMnO4 Solution vs Standard Oxalic Acid Solution",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+3+Volumetric+Titration+KMnO4+Solution+vs+Standard+Oxalic+Acid+Solution",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 3 Lab Manual Notes",
+        "pdfFile": "class-12-practical-3.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-3.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p4",
+      "classId": "12",
+      "practicalNumber": 4,
+      "label": "Practical 4",
+      "title": "Preparation of Lyophilic Sol (Starch / Egg Albumin) and Lyophobic Sol (Ferric Hydroxide)",
+      "video": {
+        "title": "Class 12 Practical 4 — Preparation of Lyophilic Sol (Starch / Egg Albumin) and Lyophobic Sol (Ferric Hydroxide)",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+4+Preparation+of+Lyophilic+Sol+Starch+Egg+Albumin+and+Lyophobic+Sol+Ferric+Hydroxide+",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 4 Lab Manual Notes",
+        "pdfFile": "class-12-practical-4.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-4.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p5",
+      "classId": "12",
+      "practicalNumber": 5,
+      "label": "Practical 5",
+      "title": "Effect of Concentration and Temperature on Rate of Reaction (Na2S2O3 + HCl)",
+      "video": {
+        "title": "Class 12 Practical 5 — Effect of Concentration and Temperature on Rate of Reaction (Na2S2O3 + HCl)",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+5+Effect+of+Concentration+and+Temperature+on+Rate+of+Reaction+Na2S2O3+HCl+",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 5 Lab Manual Notes",
+        "pdfFile": "class-12-practical-5.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-5.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p6",
+      "classId": "12",
+      "practicalNumber": 6,
+      "label": "Practical 6",
+      "title": "Separation of Pigments from Leaves / Flowers by Paper Chromatography",
+      "video": {
+        "title": "Class 12 Practical 6 — Separation of Pigments from Leaves / Flowers by Paper Chromatography",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+6+Separation+of+Pigments+from+Leaves+Flowers+by+Paper+Chromatography",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 6 Lab Manual Notes",
+        "pdfFile": "class-12-practical-6.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-6.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p7",
+      "classId": "12",
+      "practicalNumber": 7,
+      "label": "Practical 7",
+      "title": "Preparation of Inorganic Double Salt: Potash Alum / Ferrous Ammonium Sulphate",
+      "video": {
+        "title": "Class 12 Practical 7 — Preparation of Inorganic Double Salt: Potash Alum / Ferrous Ammonium Sulphate",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+7+Preparation+of+Inorganic+Double+Salt+Potash+Alum+Ferrous+Ammonium+Sulphate",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 7 Lab Manual Notes",
+        "pdfFile": "class-12-practical-7.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-7.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p8",
+      "classId": "12",
+      "practicalNumber": 8,
+      "label": "Practical 8",
+      "title": "Tests for Functional Groups in Organic Compounds (Unsaturation, Alcohol, Phenol)",
+      "video": {
+        "title": "Class 12 Practical 8 — Tests for Functional Groups in Organic Compounds (Unsaturation, Alcohol, Phenol)",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+8+Tests+for+Functional+Groups+in+Organic+Compounds+Unsaturation+Alcohol+Phenol+",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 8 Lab Manual Notes",
+        "pdfFile": "class-12-practical-8.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-8.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p9",
+      "classId": "12",
+      "practicalNumber": 9,
+      "label": "Practical 9",
+      "title": "Tests for Aldehydes, Ketones, Carboxylic Acids and Primary Amines",
+      "video": {
+        "title": "Class 12 Practical 9 — Tests for Aldehydes, Ketones, Carboxylic Acids and Primary Amines",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+9+Tests+for+Aldehydes+Ketones+Carboxylic+Acids+and+Primary+Amines",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 9 Lab Manual Notes",
+        "pdfFile": "class-12-practical-9.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-9.pdf",
+        "pages": 2
+      }
+    },
+    {
+      "id": "c12-p10",
+      "classId": "12",
+      "practicalNumber": 10,
+      "label": "Practical 10",
+      "title": "Qualitative Salt Analysis: Identification of One Cation and One Anion in Given Salt",
+      "video": {
+        "title": "Class 12 Practical 10 — Qualitative Salt Analysis: Identification of One Cation and One Anion in Given Salt",
+        "youtubeUrl": "https://www.youtube.com/results?search_query=Class+12+Chemistry+Practical+10+Qualitative+Salt+Analysis+Identification+of+One+Cation+and+One+Anion+in+Given+Salt",
+        "duration": "25 mins"
+      },
+      "notes": {
+        "title": "Class 12 Practical 10 Lab Manual Notes",
+        "pdfFile": "class-12-practical-10.pdf",
+        "pdfUrl": "/api/notes/class-12-practical-10.pdf",
+        "pages": 2
+      }
     }
   ]
 }
