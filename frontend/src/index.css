@@ -1226,3 +1226,37 @@ body {
     justify-content: center;
   }
 }
+
+/* ===== TIGHTER SPACING: HERO -> CLASS CARDS ===== */
+.page-main {
+  gap: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 2rem;
+}
+
+.nk-hero-banner {
+  min-height: 0;
+  padding: 0.5rem 0 0;
+}
+
+/* Space for the hero text only; cards start right after it */
+.nk-hero-banner .hero-content {
+  padding-bottom: 0.5rem;
+}
+
+.pw-grid {
+  margin-top: 0;
+  gap: 0.9rem;
+}
+
+/* No extra top gap above the topbar */
+.top-right-admin-bar {
+  padding-top: 0.75rem;
+}
+
+/* Mobile: keep the space for the banner image on top */
+@media (max-width: 860px) {
+  .nk-hero-banner {
+    padding: calc(56.25vw - 5rem) 0 1rem;
+  }
+}
