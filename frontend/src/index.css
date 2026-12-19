@@ -1089,3 +1089,140 @@ button {
     width: 105px;
   }
 }
+/* ===== FULL-SITE BANNER BACKGROUND ===== */
+html,
+body {
+  background: #06245f;
+  background-attachment: scroll;
+}
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Banner stays fixed behind the whole site; content scrolls over it */
+.app-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(4, 26, 71, 0) 55%, rgba(4, 26, 71, 0.6) 100%),
+    url("/hero-banner.png") center top / cover no-repeat,
+    #06245f;
+}
+
+/* Hero: text on the right, beside the teacher */
+.nk-hero-banner {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  overflow: visible;
+  text-align: left;
+  min-height: 68vh;
+  padding: 0.5rem 0 2rem;
+}
+
+.nk-hero-banner .hero-content {
+  margin-left: 50%;
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-shadow: 0 2px 14px rgba(4, 26, 71, 0.55);
+}
+
+.nk-hero-banner .hero-tag {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  margin-bottom: 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #e0f2fe;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-shadow: none;
+}
+
+.nk-hero-banner .hero-nk-title {
+  color: #ffffff;
+  font-size: clamp(1.6rem, 3vw, 2.7rem);
+}
+
+.nk-hero-banner .hero-name-blue {
+  color: #7dd3fc;
+}
+
+.nk-hero-banner .hero-description {
+  margin: 0.9rem 0 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+  line-height: 1.55;
+}
+
+.nk-hero-banner .typewriter-line {
+  justify-content: flex-start;
+  min-height: 2.2rem;
+  margin-top: 0.6rem;
+  color: #67e8f9;
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
+}
+
+.nk-hero-banner .typewriter-cursor {
+  color: #ffffff;
+}
+
+.nk-hero-banner .hero-explore-btn {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0a3b97;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-shadow: none;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nk-hero-banner .hero-explore-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+}
+
+.loading-state {
+  color: #ffffff;
+}
+
+/* Mobile / tablet: banner on top, text below it */
+@media (max-width: 860px) {
+  .app-shell::before {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: url("/hero-banner.png") center / 100% 100% no-repeat;
+    -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  }
+
+  .nk-hero-banner {
+    min-height: 0;
+    padding: calc(56.25vw - 5rem) 0 1.5rem;
+    text-align: center;
+  }
+
+  .nk-hero-banner .hero-content {
+    margin: 0;
+    width: 100%;
+    align-items: center;
+  }
+
+  .nk-hero-banner .typewriter-line {
+    justify-content: center;
+  }
+}
